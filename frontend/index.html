@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Chatbot</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; }
+        .container { max-width: 700px; margin: 40px auto; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px #ccc; padding: 24px; }
+        .side-pane { float: left; width: 180px; margin-right: 24px; }
+        .chat { margin-left: 200px; }
+        .message { margin: 12px 0; }
+        .bot { color: #333; }
+        .user { color: #0078d7; text-align: right; }
+        select, button, input[type=text] { padding: 8px; margin: 8px 0; width: 100%; }
+        #loginForm { margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <form id="loginForm">
+        <h3>Login</h3>
+        <input type="text" id="username" placeholder="Username" required />
+        <input type="password" id="password" placeholder="Password" required />
+        <button type="submit">Login</button>
+    </form>
+    <button id="logoutBtn" style="display:none;">Logout</button>
+    <div class="side-pane">
+        <h3>Select Domain</h3>
+        <select id="domainSelect"></select>
+        <button onclick="startInterview()" id="startBtn" disabled>Start</button>
+    </div>
+    <div class="chat" id="chatWindow">
+        <div class="message bot">Please login and select a domain to start your interview.</div>
+    </div>
+    <form id="answerForm" style="display:none; margin-top:20px;">
+        <input type="text" id="answerInput" placeholder="Type your answer..." required />
+        <button type="submit">Send</button>
+    </form>
+</div>
+<script>
+let sessionId = null;
+let currentDomain = null;
+let token = null;
+
+async function fetchDomains() {
+    const res = await fetch('http://localhost:8000/domains', {
+        headers: { 'Authorization': 'Bearer ' + token }
+    });
+    const data = await res.json();
+    const select = document.getElementById('domainSelect');
+    select.innerHTML = '';
+    data.domains.forEach(domain => {
+        const opt = document.createElement('option');
+        opt.value = domain;
+        opt.textContent = domain.replace('_', ' ').toUpperCase();
+        select.appendChild(opt);
+    });
+    document.getElementById('startBtn').disabled = false;
+}
+
+async function startInterview() {
+    currentDomain = document.getElementById('domainSelect').value;
+    const res = await fetch('http://localhost:8000/start', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + token },
+        body: JSON.stringify({ domain: currentDomain })
+    });
+    const data = await res.json();
+    sessionId = data.session_id;
+    document.getElementById('chatWindow').innerHTML = `<div class='message bot'><b>Domain:</b> ${currentDomain.toUpperCase()}</div>`;
+    addBotMessage(data.question);
+    document.getElementById('answerForm').style.display = '';
+}
+
+function addBotMessage(msg) {
+    const chat = document.getElementById('chatWindow');
+    const div = document.createElement('div');
+    div.className = 'message bot';
+    div.textContent = msg;
+    chat.appendChild(div);
+    chat.scrollTop = chat.scrollHeight;
+}
+
+function addUserMessage(msg) {
+    const chat = document.getElementById('chatWindow');
+    const div = document.createElement('div');
+    div.className = 'message user';
+    div.textContent = msg;
+    chat.appendChild(div);
+    chat.scrollTop = chat.scrollHeight;
+}
+
+document.getElementById('answerForm').onsubmit = async function(e) {
+    e.preventDefault();
+    const answer = document.getElementById('answerInput').value;
+    addUserMessage(answer);
+    document.getElementById('answerInput').value = '';
+    const res = await fetch('http://localhost:8000/next', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + token },
+        body: JSON.stringify({ session_id: sessionId, answer })
+    });
+    const data = await res.json();
+    addBotMessage('Suggestion: ' + data.suggestion);
+    if (data.next_question) {
+        addBotMessage(data.next_question);
+    } else {
+        addBotMessage('Interview finished!');
+        document.getElementById('answerForm').style.display = 'none';
+    }
+};
+
+document.getElementById('loginForm').onsubmit = async function(e) {
+    e.preventDefault();
+    const username = document.getElementById('username').value;
+    const password = document.getElementById('password').value;
+    const res = await fetch('http://localhost:8000/token', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: `username=${encodeURIComponent(username)}&password=${encodeURIComponent(password)}`
+    });
+    if (res.ok) {
+        const data = await res.json();
+        token = data.access_token;
+        document.getElementById('loginForm').style.display = 'none';
+        document.getElementById('logoutBtn').style.display = '';
+        fetchDomains();
+    } else {
+        alert('Login failed!');
+    }
+};
+
+document.getElementById('logoutBtn').onclick = function() {
+    token = null;
+    document.getElementById('loginForm').style.display = '';
+    document.getElementById('logoutBtn').style.display = 'none';
+    document.getElementById('chatWindow').innerHTML = '<div class="message bot">Please login and select a domain to start your interview.</div>';
+    document.getElementById('answerForm').style.display = 'none';
+    document.getElementById('startBtn').disabled = true;
+};
+</script>
+</body>
+</html>

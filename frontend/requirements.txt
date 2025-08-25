@@ -1,0 +1,8 @@
+# This file is no longer needed for React frontend
+# Use package.json and npm/yarn for React dependencies
+# 
+# To install React dependencies, run:
+# npm install
+# 
+# To start the React frontend, run:
+# npm start

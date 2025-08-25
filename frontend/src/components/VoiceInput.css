@@ -1,0 +1,106 @@
+.voice-input-container {
+  margin: 10px 0;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+.voice-controls {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.voice-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.start-button {
+  background: #4CAF50;
+  color: white;
+}
+
+.start-button:hover:not(:disabled) {
+  background: #45a049;
+  transform: translateY(-2px);
+}
+
+.start-button:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.stop-button {
+  background: #f44336;
+  color: white;
+  animation: pulse 1.5s infinite;
+}
+
+.stop-button:hover {
+  background: #da190b;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(244, 67, 54, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(244, 67, 54, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(244, 67, 54, 0);
+  }
+}
+
+.recording-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #f44336;
+  font-weight: 500;
+}
+
+.recording-pulse {
+  width: 12px;
+  height: 12px;
+  background: #f44336;
+  border-radius: 50%;
+  animation: pulse-dot 1s infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.7;
+  }
+}
+
+.transcript-preview {
+  margin-top: 10px;
+  padding: 10px;
+  background: #e8f5e8;
+  border-radius: 5px;
+  border-left: 4px solid #4CAF50;
+  font-size: 14px;
+}
+
+.voice-error {
+  color: #f44336;
+  text-align: center;
+  padding: 10px;
+  background: #ffeaea;
+  border-radius: 5px;
+}

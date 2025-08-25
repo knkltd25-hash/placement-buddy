@@ -1,0 +1,1668 @@
+{
+  "python": {
+    "easy": [
+      {
+        "title": "Hello, World!",
+        "description": "Write a program that prints 'Hello, World!' to the console.",
+        "example": "Output: Hello, World!",
+        "solution": "```python\nprint(\"Hello, World!\")\n```\nExplanation: The `print()` function displays the specified text on the console.",
+        "concepts": [
+          "print",
+          "strings"
+        ]
+      },
+      {
+        "title": "Sum of Two Numbers",
+        "description": "Write a program that takes two numbers as input and prints their sum.",
+        "example": "Input: 5, 3  Output: 8",
+        "solution": "```python\nnum1 = int(input())\nnum2 = int(input())\nsum_of_numbers = num1 + num2\nprint(sum_of_numbers)\n```\nExplanation: The `input()` function reads user input, which is then converted to integers using `int()`. The `+` operator adds the two numbers, and the result is printed.",
+        "concepts": [
+          "input",
+          "variables",
+          "data types (integers)",
+          "operators (+)",
+          "print"
+        ]
+      },
+      {
+        "title": "Area of a Rectangle",
+        "description": "Calculate the area of a rectangle given its length and width.",
+        "example": "Input: length=5, width=10 Output: 50",
+        "solution": "```python\nlength = float(input())\nwidth = float(input())\narea = length * width\nprint(area)\n```\nExplanation:  We take the length and width as input (as floats), then multiply them to get the area, finally printing the area.",
+        "concepts": [
+          "input",
+          "variables",
+          "data types (floats)",
+          "operators (*)",
+          "print"
+        ]
+      },
+      {
+        "title": "Even or Odd",
+        "description": "Write a program that takes an integer as input and prints whether it's even or odd.",
+        "example": "Input: 7  Output: Odd",
+        "solution": "```python\nnumber = int(input())\nif number % 2 == 0:\n    print(\"Even\")\nelse:\n    print(\"Odd\")\n```\nExplanation: The `%` operator calculates the remainder after division by 2. If the remainder is 0, the number is even; otherwise, it's odd.",
+        "concepts": [
+          "input",
+          "variables",
+          "data types (integers)",
+          "operators (%)",
+          "conditional statements (if/else)",
+          "print"
+        ]
+      },
+      {
+        "title": "Positive, Negative, or Zero",
+        "description": "Write a program that takes a number as input and prints whether it's positive, negative, or zero.",
+        "example": "Input: -5  Output: Negative",
+        "solution": "```python\nnumber = float(input())\nif number > 0:\n    print(\"Positive\")\nelif number < 0:\n    print(\"Negative\")\nelse:\n    print(\"Zero\")\n```\nExplanation: This code checks if the input number is greater than 0 (positive), less than 0 (negative), or equal to 0 (zero) using conditional statements.",
+        "concepts": [
+          "input",
+          "variables",
+          "data types (floats)",
+          "conditional statements (if/elif/else)",
+          "print"
+        ]
+      },
+      {
+        "title": "Print Numbers from 1 to N",
+        "description": "Write a program that takes an integer N as input and prints all numbers from 1 to N (inclusive).",
+        "example": "Input: 5  Output: 1 2 3 4 5",
+        "solution": "```python\nn = int(input())\nfor i in range(1, n + 1):\n    print(i, end=\" \")\nprint()\n```\nExplanation: The `for` loop iterates from 1 to N (inclusive). The `print()` function displays each number, and `end=\" \"` adds a space after each number. `print()` after the loop starts a new line.",
+        "concepts": [
+          "input",
+          "variables",
+          "data types (integers)",
+          "loops (for loop)",
+          "range()",
+          "print"
+        ]
+      },
+      {
+        "title": "Sum of Numbers from 1 to N",
+        "description": "Write a program that takes an integer N as input and calculates the sum of all numbers from 1 to N.",
+        "example": "Input: 5  Output: 15",
+        "solution": "```python\nn = int(input())\nsum_of_numbers = 0\nfor i in range(1, n + 1):\n    sum_of_numbers += i\nprint(sum_of_numbers)\n```\nExplanation:  The code initializes a variable `sum_of_numbers` to 0. It then iterates from 1 to N, adding each number to `sum_of_numbers`. Finally, it prints the `sum_of_numbers`.",
+        "concepts": [
+          "input",
+          "variables",
+          "data types (integers)",
+          "loops (for loop)",
+          "range()",
+          "operators (+=)",
+          "print"
+        ]
+      },
+      {
+        "title": "Factorial of a Number",
+        "description": "Write a program to calculate the factorial of a non-negative integer N.",
+        "example": "Input: 5 Output: 120",
+        "solution": "```python\nn = int(input())\nfactorial = 1\nif n == 0:\n  print(1)\nelse:\n  for i in range(1, n + 1):\n      factorial *= i\n  print(factorial)\n```\nExplanation: The factorial of a number n is the product of all integers from 1 to n.  The code handles the base case of n=0 (factorial is 1).  A for loop calculates the product.",
+        "concepts": [
+          "input",
+          "variables",
+          "data types (integers)",
+          "loops (for loop)",
+          "conditional statements (if)",
+          "operators (*=)",
+          "print"
+        ]
+      },
+      {
+        "title": "Simple Function: Add Two Numbers",
+        "description": "Define a function that takes two numbers as arguments and returns their sum.  Call the function with example values and print the result.",
+        "example": "Input: 2, 3 Output: 5",
+        "solution": "```python\ndef add_numbers(num1, num2):\n  return num1 + num2\n\nresult = add_numbers(2, 3)\nprint(result)\n```\nExplanation: This defines a function `add_numbers` that takes two arguments and returns their sum. It then calls the function and prints the returned value.",
+        "concepts": [
+          "functions",
+          "parameters",
+          "return values",
+          "operators (+)",
+          "print"
+        ]
+      },
+      {
+        "title": "String Length",
+        "description": "Write a program that takes a string as input and prints its length.",
+        "example": "Input: Hello Output: 5",
+        "solution": "```python\nstring = input()\nprint(len(string))\n```\nExplanation: The `len()` function returns the length of a string.",
+        "concepts": [
+          "input",
+          "variables",
+          "data types (strings)",
+          "len()",
+          "print"
+        ]
+      },
+      {
+        "title": "Reverse a String",
+        "description": "Write a program that takes a string as input and prints its reverse.",
+        "example": "Input: Hello Output: olleH",
+        "solution": "```python\nstring = input()\nreversed_string = string[::-1]\nprint(reversed_string)\n```\nExplanation: This uses string slicing with a step of -1 to reverse the string.",
+        "concepts": [
+          "input",
+          "variables",
+          "data types (strings)",
+          "string slicing",
+          "print"
+        ]
+      },
+      {
+        "title": "Check if a Number is Prime",
+        "description": "Write a function that takes an integer as input and returns True if it's a prime number, False otherwise.",
+        "example": "Input: 7 Output: True",
+        "solution": "```python\ndef is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\nnumber = int(input())\nprint(is_prime(number))\n```\nExplanation: A prime number is only divisible by 1 and itself. The function iterates from 2 up to the square root of n. If any number in this range divides n evenly, n is not prime.",
+        "concepts": [
+          "functions",
+          "parameters",
+          "return values",
+          "loops (for loop)",
+          "conditional statements (if)",
+          "operators (%)",
+          "prime numbers"
+        ]
+      },
+      {
+        "title": "Find the Maximum of Two Numbers",
+        "description": "Write a function that takes two numbers as input and returns the larger of the two.",
+        "example": "Input: 5, 10 Output: 10",
+        "solution": "```python\ndef find_max(num1, num2):\n    if num1 > num2:\n        return num1\n    else:\n        return num2\n\nnumber1 = int(input())\nnumber2 = int(input())\nprint(find_max(number1,number2))\n```\nExplanation:  The function uses a conditional statement to compare the two numbers and returns the larger one.",
+        "concepts": [
+          "functions",
+          "parameters",
+          "return values",
+          "conditional statements (if/else)"
+        ]
+      },
+      {
+        "title": "Calculate Average",
+        "description": "Write a function to calculate the average of numbers in a list.",
+        "example": "Input: [1, 2, 3, 4, 5] Output: 3.0",
+        "solution": "```python\ndef calculate_average(numbers):\n    if not numbers:\n        return 0  # Avoid division by zero for empty list\n    return sum(numbers) / len(numbers)\n\nnumbers_str = input().split()\nnumbers = [int(num) for num in numbers_str]\nprint(calculate_average(numbers))\n```\nExplanation: The function calculates the average by dividing the sum of the numbers by the number of elements in the list.  It also includes a check to prevent division by zero if the list is empty. List comprehension is used to convert the input string into a list of integers.",
+        "concepts": [
+          "functions",
+          "lists",
+          "loops",
+          "sum()",
+          "len()",
+          "average",
+          "list comprehension",
+          "conditional statements"
+        ]
+      },
+      {
+        "title": "Simple Calculator",
+        "description": "Write a program that takes two numbers and an operator (+, -, *, /) as input and performs the corresponding operation.",
+        "example": "Input: 5, 2, + Output: 7",
+        "solution": "```python\nnum1 = float(input())\nnum2 = float(input())\noperator = input()\n\nif operator == '+':\n    print(num1 + num2)\nelif operator == '-':\n    print(num1 - num2)\nelif operator == '*':\n    print(num1 * num2)\nelif operator == '/':\n    if num2 == 0:\n        print(\"Division by zero error!\")\n    else:\n        print(num1 / num2)\nelse:\n    print(\"Invalid operator\")\n```\nExplanation:  The program takes two numbers and an operator as input.  It then uses conditional statements to determine which operation to perform.  It also includes error handling for division by zero and invalid operators.",
+        "concepts": [
+          "input",
+          "variables",
+          "data types (floats, strings)",
+          "conditional statements (if/elif/else)",
+          "operators (+, -, *, /)",
+          "error handling"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "title": "Palindrome Checker with Special Characters",
+        "description": "Write a function that checks if a given string is a palindrome, ignoring spaces, punctuation, and case.",
+        "example": "Input: 'A man, a plan, a canal: Panama'  Output: True",
+        "solution": "```python\nimport re\n\ndef is_palindrome(text):\n    processed_text = re.sub(r'[^a-zA-Z0-9]', '', text).lower()\n    return processed_text == processed_text[::-1]\n\n# Explanation:\n# 1. Import the 're' module for regular expressions.\n# 2. Use re.sub() to remove non-alphanumeric characters and convert to lowercase.\n# 3. Compare the processed string with its reverse.\n```",
+        "concepts": [
+          "string manipulation",
+          "regular expressions",
+          "palindrome"
+        ]
+      },
+      {
+        "title": "Anagram Grouping",
+        "description": "Given a list of strings, group the anagrams together. Return a list of lists, where each inner list contains anagrams.",
+        "example": "Input: ['eat', 'tea', 'tan', 'ate', 'nat', 'bat'] Output: [['eat', 'tea', 'ate'], ['tan', 'nat'], ['bat']]",
+        "solution": "```python\nfrom collections import defaultdict\n\ndef group_anagrams(strs):\n    anagram_groups = defaultdict(list)\n    for s in strs:\n        sorted_s = ''.join(sorted(s))\n        anagram_groups[sorted_s].append(s)\n    return list(anagram_groups.values())\n\n# Explanation:\n# 1. Use a defaultdict to store lists of anagrams, keyed by the sorted string.\n# 2. Iterate through the input list.\n# 3. Sort each string to create a key.\n# 4. Append the original string to the appropriate list in the defaultdict.\n# 5. Return the values (lists of anagrams) as a list.\n```",
+        "concepts": [
+          "string manipulation",
+          "dictionaries",
+          "sorting",
+          "anagrams"
+        ]
+      },
+      {
+        "title": "Median of Two Sorted Arrays",
+        "description": "Given two sorted arrays, find the median of the combined sorted array.",
+        "example": "Input: nums1 = [1, 3], nums2 = [2] Output: 2.0",
+        "solution": "```python\ndef find_median_sorted_arrays(nums1, nums2):\n    merged_array = sorted(nums1 + nums2)\n    n = len(merged_array)\n    if n % 2 == 0:\n        # Even length, take average of middle two\n        mid1 = merged_array[n // 2 - 1]\n        mid2 = merged_array[n // 2]\n        return (mid1 + mid2) / 2.0\n    else:\n        # Odd length, return middle element\n        return float(merged_array[n // 2])\n\n# Explanation:\n# 1. Merge the two arrays and sort the result.\n# 2. Find the length of the merged array.\n# 3. If the length is even, return the average of the two middle elements.\n# 4. If the length is odd, return the middle element.\n```",
+        "concepts": [
+          "arrays",
+          "sorting",
+          "median"
+        ]
+      },
+      {
+        "title": "Binary Search Implementation",
+        "description": "Implement the binary search algorithm to find a target value in a sorted array. Return the index if found, otherwise return -1.",
+        "example": "Input: nums = [-1,0,3,5,9,12], target = 9 Output: 4",
+        "solution": "```python\ndef binary_search(nums, target):\n    left = 0\n    right = len(nums) - 1\n\n    while left <= right:\n        mid = (left + right) // 2\n        if nums[mid] == target:\n            return mid\n        elif nums[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n\n    return -1\n\n# Explanation:\n# 1. Initialize left and right pointers to the start and end of the array.\n# 2. While left is less than or equal to right:\n#    a. Calculate the middle index.\n#    b. If the middle element is the target, return the index.\n#    c. If the middle element is less than the target, move the left pointer to mid + 1.\n#    d. If the middle element is greater than the target, move the right pointer to mid - 1.\n# 3. If the target is not found, return -1.\n```",
+        "concepts": [
+          "algorithms",
+          "binary search"
+        ]
+      },
+      {
+        "title": "File Word Count",
+        "description": "Write a function that reads a text file and returns a dictionary containing the count of each word in the file. Handle file not found errors.",
+        "example": "Input: A file named 'example.txt' containing 'This is a test. This is another test.' Output: {'this': 2, 'is': 2, 'a': 1, 'test': 2, 'another': 1}",
+        "solution": "```python\nimport re\n\ndef word_count(filename):\n    try:\n        with open(filename, 'r') as f:\n            text = f.read().lower()\n            words = re.findall(r'\\b\\w+\\b', text)\n            word_counts = {}\n            for word in words:\n                word_counts[word] = word_counts.get(word, 0) + 1\n            return word_counts\n    except FileNotFoundError:\n        return f'Error: File {filename} not found.'\n\n# Explanation:\n# 1. Use a try-except block to handle FileNotFoundError.\n# 2. Open the file in read mode ('r').\n# 3. Read the entire file content and convert it to lowercase.\n# 4. Use re.findall to extract words using a regular expression.\n# 5. Iterate through the words and update the word counts in a dictionary.\n# 6. Return the dictionary of word counts.\n```",
+        "concepts": [
+          "file handling",
+          "error handling",
+          "dictionaries",
+          "string manipulation"
+        ]
+      },
+      {
+        "title": "CSV to JSON Converter",
+        "description": "Write a function that reads a CSV file and converts it to a JSON file. The first row of the CSV should be treated as headers.",
+        "example": "Input: A file named 'data.csv' containing 'Name,Age\\nJohn,30\\nJane,25' Output: A file named 'data.json' containing '[{\"Name\": \"John\", \"Age\": \"30\"}, {\"Name\": \"Jane\", \"Age\": \"25\"}]'",
+        "solution": "```python\nimport csv\nimport json\n\ndef csv_to_json(csv_filename, json_filename):\n    data = []\n    try:\n        with open(csv_filename, 'r') as csvfile:\n            csvreader = csv.DictReader(csvfile)\n            for row in csvreader:\n                data.append(row)\n\n        with open(json_filename, 'w') as jsonfile:\n            json.dump(data, jsonfile, indent=4)\n\n    except FileNotFoundError:\n        print(f'Error: File {csv_filename} not found.')\n    except Exception as e:\n        print(f'An error occurred: {e}')\n\n# Explanation:\n# 1. Use the csv and json modules.\n# 2. Open the CSV file in read mode and use csv.DictReader to read rows as dictionaries.\n# 3. Append each row (dictionary) to a list.\n# 4. Open the JSON file in write mode and use json.dump to write the list of dictionaries to the file with indentation for readability.\n# 5. Handles FileNotFoundError and other potential exceptions.\n```",
+        "concepts": [
+          "file handling",
+          "csv",
+          "json",
+          "error handling"
+        ]
+      },
+      {
+        "title": "Simple Bank Account Class",
+        "description": "Create a BankAccount class with methods for deposit, withdraw, and get_balance. Ensure that the balance cannot go below zero during withdrawal.",
+        "example": "account = BankAccount(100)\\naccount.deposit(50)\\naccount.withdraw(20)\\nprint(account.get_balance()) # Output: 130\\naccount.withdraw(200) #Prints: Insufficient funds.",
+        "solution": "```python\nclass BankAccount:\n    def __init__(self, initial_balance=0):\n        self.balance = initial_balance\n\n    def deposit(self, amount):\n        self.balance += amount\n\n    def withdraw(self, amount):\n        if self.balance >= amount:\n            self.balance -= amount\n        else:\n            print(\"Insufficient funds.\")\n\n    def get_balance(self):\n        return self.balance\n\n# Explanation:\n# 1. Define a BankAccount class with an initial balance.\n# 2. Implement deposit, withdraw, and get_balance methods.\n# 3. Ensure that withdrawal is only allowed if sufficient funds are available.\n```",
+        "concepts": [
+          "object-oriented programming",
+          "classes",
+          "methods"
+        ]
+      },
+      {
+        "title": "Implementing a Stack Data Structure",
+        "description": "Implement a Stack class with push, pop, peek, and is_empty methods. Handle potential underflow errors when popping from an empty stack.",
+        "example": "stack = Stack()\\nstack.push(1)\\nstack.push(2)\\nprint(stack.pop()) # Output: 2\\nprint(stack.peek()) # Output: 1\\nprint(stack.is_empty()) # Output: False\\nstack.pop()\\nprint(stack.is_empty()) # Output: True",
+        "solution": "```python\nclass Stack:\n    def __init__(self):\n        self.items = []\n\n    def push(self, item):\n        self.items.append(item)\n\n    def pop(self):\n        if not self.is_empty():\n            return self.items.pop()\n        else:\n            return \"Stack is empty\"\n\n    def peek(self):\n        if not self.is_empty():\n            return self.items[-1]\n        else:\n            return \"Stack is empty\"\n\n    def is_empty(self):\n        return len(self.items) == 0\n\n# Explanation:\n# 1. Define a Stack class with a list to store items.\n# 2. Implement push, pop, peek, and is_empty methods.\n# 3. Handle potential underflow errors when popping or peeking from an empty stack.\n```",
+        "concepts": [
+          "data structures",
+          "object-oriented programming",
+          "stacks",
+          "error handling"
+        ]
+      },
+      {
+        "title": "URL Validator",
+        "description": "Write a function that validates a given URL. Check if the URL starts with 'http://' or 'https://' and contains a valid domain name (e.g., example.com). Use regular expressions.",
+        "example": "Input: 'https://www.example.com' Output: True\\nInput: 'ftp://www.example.com' Output: False\\nInput: 'www.example.com' Output: False",
+        "solution": "```python\nimport re\n\ndef validate_url(url):\n    pattern = r'^(http://|https://)([a-zA-Z0-9.-]+(\\.[a-zA-Z]{2,}))+$'\n    match = re.match(pattern, url)\n    return bool(match)\n\n# Explanation:\n# 1. Import the 're' module for regular expressions.\n# 2. Define a regular expression pattern that matches URLs starting with 'http://' or 'https://' and having a valid domain name.\n# 3. Use re.match() to check if the URL matches the pattern from the beginning.\n# 4. Return True if there's a match, False otherwise.\n```",
+        "concepts": [
+          "string manipulation",
+          "regular expressions",
+          "validation"
+        ]
+      },
+      {
+        "title": "Implementing a Queue Data Structure",
+        "description": "Implement a Queue class using a list. It should have enqueue, dequeue, peek and is_empty methods. Ensure that dequeue and peek handle the case of an empty queue.",
+        "example": "queue = Queue()\\nqueue.enqueue(1)\\nqueue.enqueue(2)\\nprint(queue.dequeue()) # Output: 1\\nprint(queue.peek()) # Output: 2\\nprint(queue.is_empty()) # Output: False",
+        "solution": "```python\nclass Queue:\n    def __init__(self):\n        self.items = []\n\n    def enqueue(self, item):\n        self.items.append(item)\n\n    def dequeue(self):\n        if not self.is_empty():\n            return self.items.pop(0)\n        else:\n            return \"Queue is empty\"\n\n    def peek(self):\n        if not self.is_empty():\n            return self.items[0]\n        else:\n            return \"Queue is empty\"\n\n    def is_empty(self):\n        return len(self.items) == 0\n\n# Explanation:\n# 1. Create a Queue class with an empty list for storing elements.\n# 2. 'enqueue' adds an element to the end of the list (the rear of the queue).\n# 3. 'dequeue' removes and returns the first element (at index 0), handling the empty queue case.\n# 4. 'peek' returns the first element without removing it, handling the empty queue case.\n# 5. 'is_empty' checks if the queue is empty.\n```",
+        "concepts": [
+          "data structures",
+          "object-oriented programming",
+          "queues",
+          "error handling"
+        ]
+      },
+      {
+        "title": "Simple Calculator",
+        "description": "Write a function that takes a string expression (e.g., '2 + 3 * 4') and returns the result. Handle basic arithmetic operations (+, -, *, /) with proper operator precedence and deal with division by zero errors.",
+        "example": "Input: '2 + 3 * 4' Output: 14\\nInput: '10 / 0' Output: Division by zero error.",
+        "solution": "```python\ndef calculate(expression):\n    try:\n        result = eval(expression)\n        return result\n    except ZeroDivisionError:\n        return 'Division by zero error.'\n    except Exception as e:\n        return f'Invalid expression: {e}'\n\n# Explanation:\n# 1. Use try-except block to handle potential errors.\n# 2. Use eval() to evaluate the expression.\n# 3. Handle ZeroDivisionError and other possible exceptions such as syntax errors.\n```",
+        "concepts": [
+          "string manipulation",
+          "error handling",
+          "arithmetic operations"
+        ]
+      },
+      {
+        "title": "Finding the Intersection of Two Lists",
+        "description": "Write a function that takes two lists as input and returns a new list containing the elements that are common to both lists, without duplicates.",
+        "example": "Input: list1 = [1, 2, 2, 3, 4, 5], list2 = [2, 4, 6] Output: [2, 4]",
+        "solution": "```python\ndef intersection(list1, list2):\n    set1 = set(list1)\n    set2 = set(list2)\n    return list(set1.intersection(set2))\n\n# Explanation:\n# 1. Convert both lists to sets to remove duplicates and enable efficient intersection calculation.\n# 2. Calculate the intersection of the two sets.\n# 3. Convert the resulting set back to a list.\n```",
+        "concepts": [
+          "arrays",
+          "lists",
+          "sets"
+        ]
+      },
+      {
+        "title": "Simple Inventory Management System",
+        "description": "Create a class `Inventory` that represents an inventory of items. The class should have the following methods: `add_item(item_name, quantity)`, `remove_item(item_name, quantity)`, `get_item_quantity(item_name)`, and `list_all_items()`. Handle cases where an item is not found, or the requested quantity to remove is more than available.",
+        "example": "inventory = Inventory()\\ninventory.add_item('apple', 10)\\ninventory.add_item('banana', 5)\\nprint(inventory.get_item_quantity('apple')) # Output: 10\\ninventory.remove_item('apple', 3)\\nprint(inventory.get_item_quantity('apple')) # Output: 7\\ninventory.remove_item('orange', 2) # Prints: Item not found\\ninventory.remove_item('apple', 10) #Prints: Not enough items in stock",
+        "solution": "```python\nclass Inventory:\n    def __init__(self):\n        self.items = {}\n\n    def add_item(self, item_name, quantity):\n        if item_name in self.items:\n            self.items[item_name] += quantity\n        else:\n            self.items[item_name] = quantity\n\n    def remove_item(self, item_name, quantity):\n        if item_name not in self.items:\n            print(\"Item not found\")\n            return\n\n        if self.items[item_name] < quantity:\n            print(\"Not enough items in stock\")\n            return\n\n        self.items[item_name] -= quantity\n\n    def get_item_quantity(self, item_name):\n        if item_name in self.items:\n            return self.items[item_name]\n        else:\n            return 0\n\n    def list_all_items(self):\n        return self.items\n```",
+        "concepts": [
+          "object-oriented programming",
+          "classes",
+          "dictionaries"
+        ]
+      },
+      {
+        "title": "Recursive Fibonacci Sequence",
+        "description": "Write a function that calculates the nth Fibonacci number using recursion.",
+        "example": "Input: 6 Output: 8",
+        "solution": "```python\ndef fibonacci(n):\n    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n - 1) + fibonacci(n - 2)\n\n# Explanation:\n# 1. Base cases: If n is 0 or less, return 0. If n is 1, return 1.\n# 2. Recursive step: Otherwise, return the sum of the (n-1)th and (n-2)th Fibonacci numbers.\n```",
+        "concepts": [
+          "recursion",
+          "algorithms"
+        ]
+      },
+      {
+        "title": "Merge Sort Implementation",
+        "description": "Implement the merge sort algorithm to sort a list of numbers.",
+        "example": "Input: [5, 2, 8, 1, 9, 4] Output: [1, 2, 4, 5, 8, 9]",
+        "solution": "```python\ndef merge_sort(arr):\n    if len(arr) <= 1:\n        return arr\n\n    mid = len(arr) // 2\n    left = arr[:mid]\n    right = arr[mid:]\n\n    left = merge_sort(left)\n    right = merge_sort(right)\n\n    return merge(left, right)\n\n\ndef merge(left, right):\n    merged = []\n    i = j = 0\n\n    while i < len(left) and j < len(right):\n        if left[i] <= right[j]:\n            merged.append(left[i])\n            i += 1\n        else:\n            merged.append(right[j])\n            j += 1\n\n    merged += left[i:]\n    merged += right[j:]\n\n    return merged\n\n# Explanation:\n# 1. The merge_sort function recursively divides the array into smaller subarrays until each subarray contains only one element.\n# 2. The merge function then merges the sorted subarrays back together in a sorted manner.\n```",
+        "concepts": [
+          "algorithms",
+          "sorting",
+          "recursion"
+        ]
+      }
+    ],
+    "advanced": [
+      {
+        "title": "Sample Advanced Problem",
+        "description": "A sample advanced level problem for python",
+        "solution": "// Sample solution for python",
+        "concepts": [
+          "advanced_programming"
+        ]
+      }
+    ]
+  },
+  "java": {
+    "easy": [
+      {
+        "title": "Hello, World!",
+        "description": "Write a Java program that prints \"Hello, World!\" to the console.",
+        "example": "Output: Hello, World!",
+        "solution": "// Simple Java program to print Hello, World!\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, World!\");\n    }\n}",
+        "concepts": [
+          "Basic syntax",
+          "Output",
+          "Main method"
+        ]
+      },
+      {
+        "title": "Sum of Two Numbers",
+        "description": "Write a program that takes two integer inputs from the user and prints their sum.",
+        "example": "Input: 5 10 Output: 15",
+        "solution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.print(\"Enter the first number: \");\n        int num1 = scanner.nextInt();\n        System.out.print(\"Enter the second number: \");\n        int num2 = scanner.nextInt();\n        int sum = num1 + num2;\n        System.out.println(\"Sum: \" + sum);\n        scanner.close();\n    }\n}",
+        "concepts": [
+          "Variables",
+          "Data types (int)",
+          "Operators (+)",
+          "Input",
+          "Output",
+          "Scanner"
+        ]
+      },
+      {
+        "title": "Area of a Rectangle",
+        "description": "Write a program to calculate the area of a rectangle given its length and width as input.",
+        "example": "Input: 5 10 Output: Area: 50",
+        "solution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.print(\"Enter the length: \");\n        double length = scanner.nextDouble();\n        System.out.print(\"Enter the width: \");\n        double width = scanner.nextDouble();\n        double area = length * width;\n        System.out.println(\"Area: \" + area);\n        scanner.close();\n    }\n}",
+        "concepts": [
+          "Variables",
+          "Data types (double)",
+          "Operators (*)",
+          "Input",
+          "Output",
+          "Scanner"
+        ]
+      },
+      {
+        "title": "Even or Odd",
+        "description": "Write a program that takes an integer as input and prints whether it is even or odd.",
+        "example": "Input: 7 Output: Odd",
+        "solution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.print(\"Enter an integer: \");\n        int number = scanner.nextInt();\n        if (number % 2 == 0) {\n            System.out.println(\"Even\");\n        } else {\n            System.out.println(\"Odd\");\n        }\n        scanner.close();\n    }\n}",
+        "concepts": [
+          "Variables",
+          "Data types (int)",
+          "Operators (%)",
+          "Conditional statements (if-else)",
+          "Input",
+          "Output"
+        ]
+      },
+      {
+        "title": "Simple Calculator",
+        "description": "Write a program that takes two numbers and an operator (+, -, *, /) as input and performs the corresponding operation.",
+        "example": "Input: 5 2 + Output: 7.0",
+        "solution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.print(\"Enter the first number: \");\n        double num1 = scanner.nextDouble();\n        System.out.print(\"Enter the second number: \");\n        double num2 = scanner.nextDouble();\n        System.out.print(\"Enter the operator (+, -, *, /): \");\n        char operator = scanner.next().charAt(0);\n\n        double result;\n\n        switch (operator) {\n            case '+':\n                result = num1 + num2;\n                break;\n            case '-':\n                result = num1 - num2;\n                break;\n            case '*':\n                result = num1 * num2;\n                break;\n            case '/':\n                if (num2 == 0) {\n                    System.out.println(\"Division by zero!\");\n                    return;\n                }\n                result = num1 / num2;\n                break;\n            default:\n                System.out.println(\"Invalid operator!\");\n                return;\n        }\n\n        System.out.println(\"Result: \" + result);\n        scanner.close();\n    }\n}",
+        "concepts": [
+          "Variables",
+          "Data types (double, char)",
+          "Operators (+, -, *, /)",
+          "Conditional statements (switch)",
+          "Input",
+          "Output"
+        ]
+      },
+      {
+        "title": "Print Numbers 1 to N",
+        "description": "Write a program that takes an integer N as input and prints numbers from 1 to N.",
+        "example": "Input: 5 Output: 1 2 3 4 5",
+        "solution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.print(\"Enter an integer N: \");\n        int n = scanner.nextInt();\n\n        for (int i = 1; i <= n; i++) {\n            System.out.print(i + \" \");\n        }\n        System.out.println(); // Add a newline at the end\n        scanner.close();\n    }\n}",
+        "concepts": [
+          "Variables",
+          "Data types (int)",
+          "Loops (for)",
+          "Input",
+          "Output"
+        ]
+      },
+      {
+        "title": "Factorial of a Number",
+        "description": "Write a program to calculate the factorial of a given number.",
+        "example": "Input: 5 Output: 120",
+        "solution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.print(\"Enter an integer: \");\n        int number = scanner.nextInt();\n        long factorial = 1;\n        for (int i = 1; i <= number; i++) {\n            factorial *= i;\n        }\n        System.out.println(\"Factorial: \" + factorial);\n        scanner.close();\n    }\n}",
+        "concepts": [
+          "Variables",
+          "Data types (int, long)",
+          "Loops (for)",
+          "Operators (*=)",
+          "Input",
+          "Output"
+        ]
+      },
+      {
+        "title": "Sum of Even Numbers",
+        "description": "Write a program that calculates the sum of all even numbers between 1 and N (inclusive), where N is an input number.",
+        "example": "Input: 10 Output: 30",
+        "solution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.print(\"Enter an integer N: \");\n        int n = scanner.nextInt();\n        int sum = 0;\n        for (int i = 2; i <= n; i += 2) {\n            sum += i;\n        }\n        System.out.println(\"Sum of even numbers: \" + sum);\n        scanner.close();\n    }\n}",
+        "concepts": [
+          "Variables",
+          "Data types (int)",
+          "Loops (for)",
+          "Operators (+, +=)",
+          "Input",
+          "Output"
+        ]
+      },
+      {
+        "title": "Reverse a String",
+        "description": "Write a program that reverses a given string.",
+        "example": "Input: Hello Output: olleH",
+        "solution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.print(\"Enter a string: \");\n        String inputString = scanner.nextLine();\n        String reversedString = new StringBuilder(inputString).reverse().toString();\n        System.out.println(\"Reversed string: \" + reversedString);\n        scanner.close();\n    }\n}",
+        "concepts": [
+          "Variables",
+          "Data types (String)",
+          "String manipulation",
+          "StringBuilder",
+          "Input",
+          "Output"
+        ]
+      },
+      {
+        "title": "Check Palindrome",
+        "description": "Write a program that checks if a given string is a palindrome (reads the same forwards and backward).",
+        "example": "Input: madam Output: Palindrome",
+        "solution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.print(\"Enter a string: \");\n        String inputString = scanner.nextLine();\n        String reversedString = new StringBuilder(inputString).reverse().toString();\n        if (inputString.equals(reversedString)) {\n            System.out.println(\"Palindrome\");\n        } else {\n            System.out.println(\"Not a palindrome\");\n        }\n        scanner.close();\n    }\n}",
+        "concepts": [
+          "Variables",
+          "Data types (String)",
+          "String manipulation",
+          "StringBuilder",
+          "Conditional statements (if-else)",
+          "Input",
+          "Output"
+        ]
+      },
+      {
+        "title": "Find Maximum of Two Numbers (Function)",
+        "description": "Write a function that takes two integers as input and returns the maximum of the two.",
+        "example": "Input: 5 10 Output: 10",
+        "solution": "public class Main {\n    public static int findMax(int num1, int num2) {\n        if (num1 > num2) {\n            return num1;\n        } else {\n            return num2;\n        }\n    }\n\n    public static void main(String[] args) {\n        int max = findMax(5, 10);\n        System.out.println(\"Maximum: \" + max);\n    }\n}",
+        "concepts": [
+          "Functions",
+          "Variables",
+          "Data types (int)",
+          "Conditional statements (if-else)",
+          "Return values"
+        ]
+      },
+      {
+        "title": "Calculate Average of an Array",
+        "description": "Write a function that takes an array of integers as input and returns the average of the numbers in the array.",
+        "example": "Input: [1, 2, 3, 4, 5] Output: 3.0",
+        "solution": "public class Main {\n    public static double calculateAverage(int[] arr) {\n        if (arr == null || arr.length == 0) {\n            return 0.0;\n        }\n        int sum = 0;\n        for (int num : arr) {\n            sum += num;\n        }\n        return (double) sum / arr.length;\n    }\n\n    public static void main(String[] args) {\n        int[] numbers = {1, 2, 3, 4, 5};\n        double average = calculateAverage(numbers);\n        System.out.println(\"Average: \" + average);\n    }\n}",
+        "concepts": [
+          "Functions",
+          "Arrays",
+          "Variables",
+          "Data types (int, double)",
+          "Loops (for-each)",
+          "Return values"
+        ]
+      },
+      {
+        "title": "Count Vowels in a String",
+        "description": "Write a program that counts the number of vowels (a, e, i, o, u) in a given string (case-insensitive).",
+        "example": "Input: Hello World Output: 3",
+        "solution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.print(\"Enter a string: \");\n        String inputString = scanner.nextLine().toLowerCase();\n        int vowelCount = 0;\n        for (int i = 0; i < inputString.length(); i++) {\n            char ch = inputString.charAt(i);\n            if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {\n                vowelCount++;\n            }\n        }\n        System.out.println(\"Number of vowels: \" + vowelCount);\n        scanner.close();\n    }\n}",
+        "concepts": [
+          "Variables",
+          "Data types (String, char, int)",
+          "String manipulation",
+          "Loops (for)",
+          "Conditional statements (if)",
+          "Input",
+          "Output"
+        ]
+      },
+      {
+        "title": "Find the Largest Number in an Array",
+        "description": "Write a program to find the largest number in an array of integers.",
+        "example": "Input: [10, 5, 20, 8, 15] Output: 20",
+        "solution": "public class Main {\n    public static void main(String[] args) {\n        int[] numbers = {10, 5, 20, 8, 15};\n        int largest = numbers[0];\n\n        for (int i = 1; i < numbers.length; i++) {\n            if (numbers[i] > largest) {\n                largest = numbers[i];\n            }\n        }\n\n        System.out.println(\"Largest number: \" + largest);\n    }\n}",
+        "concepts": [
+          "Arrays",
+          "Variables",
+          "Data types (int)",
+          "Loops (for)",
+          "Conditional statements (if)"
+        ]
+      },
+      {
+        "title": "Temperature Conversion",
+        "description": "Write a program that converts a temperature from Celsius to Fahrenheit. Take the Celsius temperature as input.",
+        "example": "Input: 25 Output: Fahrenheit: 77.0",
+        "solution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.print(\"Enter temperature in Celsius: \");\n        double celsius = scanner.nextDouble();\n        double fahrenheit = (celsius * 9 / 5) + 32;\n        System.out.println(\"Fahrenheit: \" + fahrenheit);\n        scanner.close();\n    }\n}",
+        "concepts": [
+          "Variables",
+          "Data types (double)",
+          "Operators (+, *, /)",
+          "Input",
+          "Output",
+          "Scanner"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "title": "Sample Medium Problem",
+        "description": "A sample medium level problem for java",
+        "solution": "// Sample solution for java",
+        "concepts": [
+          "medium_programming"
+        ]
+      }
+    ],
+    "advanced": [
+      {
+        "title": "Sample Advanced Problem",
+        "description": "A sample advanced level problem for java",
+        "solution": "// Sample solution for java",
+        "concepts": [
+          "advanced_programming"
+        ]
+      }
+    ]
+  },
+  "javascript": {
+    "easy": [
+      {
+        "title": "Sum of Two Numbers",
+        "description": "Write a function that takes two numbers as input and returns their sum.",
+        "example": "Input: 5, 3\nOutput: 8",
+        "solution": "// Function to calculate the sum of two numbers\nfunction sum(a, b) {\n  return a + b;\n}\n\n// Example usage\nconsole.log(sum(5, 3)); // Output: 8\n\n// Explanation: This function uses the '+' operator to add two numbers together and returns the result.",
+        "concepts": [
+          "variables",
+          "data types",
+          "operators",
+          "functions"
+        ]
+      },
+      {
+        "title": "Check if a Number is Even or Odd",
+        "description": "Write a function that takes an integer as input and returns 'Even' if the number is even, and 'Odd' if the number is odd.",
+        "example": "Input: 7\nOutput: Odd\nInput: 4\nOutput: Even",
+        "solution": "// Function to check if a number is even or odd\nfunction isEvenOrOdd(number) {\n  if (number % 2 === 0) {\n    return 'Even';\n  } else {\n    return 'Odd';\n  }\n}\n\n// Example usage\nconsole.log(isEvenOrOdd(7)); // Output: Odd\nconsole.log(isEvenOrOdd(4)); // Output: Even\n\n// Explanation: This function uses the modulo operator (%) to check if the number is divisible by 2. If the remainder is 0, it's even; otherwise, it's odd.",
+        "concepts": [
+          "variables",
+          "data types",
+          "operators",
+          "conditional statements",
+          "functions"
+        ]
+      },
+      {
+        "title": "Calculate Area of a Rectangle",
+        "description": "Write a function that calculates the area of a rectangle given its length and width.",
+        "example": "Input: length = 5, width = 4\nOutput: 20",
+        "solution": "// Function to calculate the area of a rectangle\nfunction calculateRectangleArea(length, width) {\n  return length * width;\n}\n\n// Example usage\nconsole.log(calculateRectangleArea(5, 4)); // Output: 20\n\n// Explanation: The area of a rectangle is calculated by multiplying its length and width.",
+        "concepts": [
+          "variables",
+          "data types",
+          "operators",
+          "functions"
+        ]
+      },
+      {
+        "title": "Reverse a String",
+        "description": "Write a function that takes a string as input and returns its reversed version.",
+        "example": "Input: 'hello'\nOutput: 'olleh'",
+        "solution": "// Function to reverse a string\nfunction reverseString(str) {\n  return str.split('').reverse().join('');\n}\n\n// Example usage\nconsole.log(reverseString('hello')); // Output: olleh\n\n// Explanation: This function first splits the string into an array of characters, then reverses the array, and finally joins the array back into a string.",
+        "concepts": [
+          "variables",
+          "data types",
+          "strings",
+          "functions",
+          "arrays",
+          "string methods"
+        ]
+      },
+      {
+        "title": "Find the Maximum of Two Numbers",
+        "description": "Write a function that takes two numbers as input and returns the larger of the two.",
+        "example": "Input: 10, 5\nOutput: 10",
+        "solution": "// Function to find the maximum of two numbers\nfunction findMax(a, b) {\n  if (a > b) {\n    return a;\n  } else {\n    return b;\n  }\n}\n\n// Example usage\nconsole.log(findMax(10, 5)); // Output: 10\n\n// Explanation: This function uses an 'if' statement to compare the two numbers and returns the larger one.",
+        "concepts": [
+          "variables",
+          "data types",
+          "operators",
+          "conditional statements",
+          "functions"
+        ]
+      },
+      {
+        "title": "Print Numbers from 1 to N",
+        "description": "Write a function that takes a number N as input and prints all numbers from 1 to N (inclusive) to the console.",
+        "example": "Input: 5\nOutput: 1\n        2\n        3\n        4\n        5",
+        "solution": "// Function to print numbers from 1 to N\nfunction printNumbers(N) {\n  for (let i = 1; i <= N; i++) {\n    console.log(i);\n  }\n}\n\n// Example usage\nprintNumbers(5);\n\n// Explanation: This function uses a 'for' loop to iterate from 1 to N and prints each number to the console.",
+        "concepts": [
+          "variables",
+          "data types",
+          "loops",
+          "console output",
+          "functions"
+        ]
+      },
+      {
+        "title": "Calculate the Sum of Numbers in an Array",
+        "description": "Write a function that takes an array of numbers as input and returns the sum of all the numbers in the array.",
+        "example": "Input: [1, 2, 3, 4, 5]\nOutput: 15",
+        "solution": "// Function to calculate the sum of numbers in an array\nfunction sumArray(arr) {\n  let sum = 0;\n  for (let i = 0; i < arr.length; i++) {\n    sum += arr[i];\n  }\n  return sum;\n}\n\n// Example usage\nconsole.log(sumArray([1, 2, 3, 4, 5])); // Output: 15\n\n// Explanation: This function iterates through the array using a 'for' loop and adds each number to the 'sum' variable.",
+        "concepts": [
+          "variables",
+          "data types",
+          "arrays",
+          "loops",
+          "operators",
+          "functions"
+        ]
+      },
+      {
+        "title": "Find the Average of Numbers in an Array",
+        "description": "Write a function that takes an array of numbers as input and returns the average of all numbers in the array.",
+        "example": "Input: [1, 2, 3, 4, 5]\nOutput: 3",
+        "solution": "// Function to calculate the average of numbers in an array\nfunction averageArray(arr) {\n  if (arr.length === 0) {\n    return 0; // Avoid division by zero\n  }\n  let sum = 0;\n  for (let i = 0; i < arr.length; i++) {\n    sum += arr[i];\n  }\n  return sum / arr.length;\n}\n\n// Example usage\nconsole.log(averageArray([1, 2, 3, 4, 5])); // Output: 3\n\n// Explanation: This function calculates the sum of the numbers in the array and then divides by the number of elements in the array to get the average. It also handles the edge case of an empty array.",
+        "concepts": [
+          "variables",
+          "data types",
+          "arrays",
+          "loops",
+          "operators",
+          "conditional statements",
+          "functions"
+        ]
+      },
+      {
+        "title": "Check if a Number is Positive, Negative, or Zero",
+        "description": "Write a function that takes a number as input and returns 'Positive' if the number is greater than 0, 'Negative' if the number is less than 0, and 'Zero' if the number is equal to 0.",
+        "example": "Input: 5\nOutput: Positive\nInput: -3\nOutput: Negative\nInput: 0\nOutput: Zero",
+        "solution": "// Function to check if a number is positive, negative, or zero\nfunction checkNumber(number) {\n  if (number > 0) {\n    return 'Positive';\n  } else if (number < 0) {\n    return 'Negative';\n  } else {\n    return 'Zero';\n  }\n}\n\n// Example usage\nconsole.log(checkNumber(5)); // Output: Positive\nconsole.log(checkNumber(-3)); // Output: Negative\nconsole.log(checkNumber(0)); // Output: Zero\n\n// Explanation: This function uses 'if-else if-else' statements to check the number against 0 and returns the corresponding string.",
+        "concepts": [
+          "variables",
+          "data types",
+          "operators",
+          "conditional statements",
+          "functions"
+        ]
+      },
+      {
+        "title": "Convert Celsius to Fahrenheit",
+        "description": "Write a function that converts a temperature from Celsius to Fahrenheit.",
+        "example": "Input: 25\nOutput: 77",
+        "solution": "// Function to convert Celsius to Fahrenheit\nfunction celsiusToFahrenheit(celsius) {\n  return (celsius * 9/5) + 32;\n}\n\n// Example usage\nconsole.log(celsiusToFahrenheit(25)); // Output: 77\n\n// Explanation: This function applies the formula (Celsius * 9/5) + 32 to convert Celsius to Fahrenheit.",
+        "concepts": [
+          "variables",
+          "data types",
+          "operators",
+          "functions"
+        ]
+      },
+      {
+        "title": "Find the Smallest Number in an Array",
+        "description": "Write a function that takes an array of numbers as input and returns the smallest number in the array.",
+        "example": "Input: [5, 2, 8, 1, 9]\nOutput: 1",
+        "solution": "// Function to find the smallest number in an array\nfunction findSmallest(arr) {\n  if (arr.length === 0) {\n    return undefined; // Handle empty array case\n  }\n  let smallest = arr[0]; // Initialize smallest with the first element\n  for (let i = 1; i < arr.length; i++) {\n    if (arr[i] < smallest) {\n      smallest = arr[i];\n    }\n  }\n  return smallest;\n}\n\n// Example usage\nconsole.log(findSmallest([5, 2, 8, 1, 9])); // Output: 1\n\n// Explanation: This function initializes 'smallest' with the first element of the array. It then iterates through the rest of the array, updating 'smallest' if it finds a smaller number.",
+        "concepts": [
+          "variables",
+          "data types",
+          "arrays",
+          "loops",
+          "conditional statements",
+          "functions"
+        ]
+      },
+      {
+        "title": "Check if a String Contains a Specific Word",
+        "description": "Write a function that takes a string and a word as input, and returns `true` if the string contains the word, and `false` otherwise.",
+        "example": "Input: 'The quick brown fox', 'fox'\nOutput: true\nInput: 'The quick brown fox', 'cat'\nOutput: false",
+        "solution": "// Function to check if a string contains a specific word\nfunction containsWord(str, word) {\n  return str.includes(word);\n}\n\n// Example usage\nconsole.log(containsWord('The quick brown fox', 'fox')); // Output: true\nconsole.log(containsWord('The quick brown fox', 'cat')); // Output: false\n\n// Explanation: This function uses the `includes()` method to check if the string contains the specified word.",
+        "concepts": [
+          "variables",
+          "data types",
+          "strings",
+          "functions",
+          "string methods"
+        ]
+      },
+      {
+        "title": "Calculate Factorial of a Number",
+        "description": "Write a function that calculates the factorial of a non-negative integer. Factorial of n (denoted as n!) is the product of all positive integers less than or equal to n.",
+        "example": "Input: 5\nOutput: 120 (5! = 5 * 4 * 3 * 2 * 1 = 120)",
+        "solution": "// Function to calculate factorial of a number\nfunction factorial(n) {\n if (n === 0) {\n  return 1; // Base case: factorial of 0 is 1\n }\n if (n < 0) {\n  return 'Factorial is not defined for negative numbers';\n }\n let result = 1;\n for (let i = 1; i <= n; i++) {\n  result *= i;\n }\n return result;\n}\n\n// Example usage\nconsole.log(factorial(5)); // Output: 120\n\n// Explanation: This function uses a for loop to multiply all numbers from 1 to n to calculate the factorial.",
+        "concepts": [
+          "variables",
+          "data types",
+          "operators",
+          "loops",
+          "conditional statements",
+          "functions"
+        ]
+      },
+      {
+        "title": "Count Vowels in a String",
+        "description": "Write a function to count the number of vowels (a, e, i, o, u) in a given string (case-insensitive).",
+        "example": "Input: 'Hello World'\nOutput: 3",
+        "solution": "// Function to count vowels in a string\nfunction countVowels(str) {\n let count = 0;\n const vowels = 'aeiouAEIOU';\n for (let i = 0; i < str.length; i++) {\n  if (vowels.includes(str[i])) {\n   count++;\n  }\n }\n return count;\n}\n\n// Example usage\nconsole.log(countVowels('Hello World')); // Output: 3\n\n// Explanation: The function iterates through the string and checks if each character is present in the 'vowels' string using includes(). If it is, the count is incremented.",
+        "concepts": [
+          "variables",
+          "data types",
+          "strings",
+          "loops",
+          "conditional statements",
+          "functions",
+          "string methods"
+        ]
+      },
+      {
+        "title": "Generate Fibonacci Sequence",
+        "description": "Write a function that generates a Fibonacci sequence up to a specified number of terms. The Fibonacci sequence starts with 0 and 1, and each subsequent number is the sum of the two preceding numbers (e.g., 0, 1, 1, 2, 3, 5, 8...).",
+        "example": "Input: 6\nOutput: [0, 1, 1, 2, 3, 5]",
+        "solution": "// Function to generate Fibonacci sequence\nfunction fibonacciSequence(n) {\n    if (n <= 0) {\n        return [];\n    }\n    if (n === 1) {\n        return [0];\n    }\n\n    const sequence = [0, 1];\n    while (sequence.length < n) {\n        const nextNumber = sequence[sequence.length - 1] + sequence[sequence.length - 2];\n        sequence.push(nextNumber);\n    }\n\n    return sequence;\n}\n\n// Example usage\nconsole.log(fibonacciSequence(6)); // Output: [0, 1, 1, 2, 3, 5]\n\n// Explanation: The function initializes a sequence array with 0 and 1. Then, it uses a while loop to calculate and push the next Fibonacci number until the sequence reaches the desired length.",
+        "concepts": [
+          "variables",
+          "data types",
+          "arrays",
+          "loops",
+          "functions"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "title": "Reverse Words in a String",
+        "description": "Given a string, reverse the order of words. Spaces should be preserved. For example, \"the sky is blue\" becomes \"blue is sky the\".",
+        "example": {
+          "input": "the sky is blue",
+          "output": "blue is sky the"
+        },
+        "solution": "```javascript\nfunction reverseWords(s) {\n  const words = s.split(' ');\n  const reversedWords = words.reverse();\n  return reversedWords.join(' ');\n}\n```\nExplanation: Split the string into an array of words, reverse the array, and then join the array back into a string with spaces.",
+        "concepts": [
+          "String manipulation",
+          "Arrays"
+        ]
+      },
+      {
+        "title": "Find the Longest Common Prefix",
+        "description": "Write a function to find the longest common prefix string amongst an array of strings. If there is no common prefix, return an empty string \"\".",
+        "example": {
+          "input": [
+            "flower",
+            "flow",
+            "flight"
+          ],
+          "output": "fl"
+        },
+        "solution": "```javascript\nfunction longestCommonPrefix(strs) {\n  if (!strs || strs.length === 0) return \"\";\n  let prefix = strs[0];\n  for (let i = 1; i < strs.length; i++) {\n    while (strs[i].indexOf(prefix) !== 0) {\n      prefix = prefix.substring(0, prefix.length - 1);\n      if (prefix === \"\") return \"\";\n    }\n  }\n  return prefix;\n}\n```\nExplanation: Iterate through the array of strings and progressively shorten the `prefix` until it matches the beginning of each string.",
+        "concepts": [
+          "String manipulation",
+          "Arrays"
+        ]
+      },
+      {
+        "title": "Implement a Queue using Arrays",
+        "description": "Implement a Queue data structure using Javascript arrays. Include enqueue (add to the back), dequeue (remove from the front), peek (view the front without removing), isEmpty, and size methods.",
+        "example": {
+          "input": "enqueue(1), enqueue(2), dequeue(), peek(), size()",
+          "output": "2, 2, 1"
+        },
+        "solution": "```javascript\nclass Queue {\n  constructor() {\n    this.items = [];\n  }\n\n  enqueue(element) {\n    this.items.push(element);\n  }\n\n  dequeue() {\n    if (this.isEmpty()) {\n      return \"Underflow\";\n    }\n    return this.items.shift();\n  }\n\n  peek() {\n    if (this.isEmpty()) {\n      return \"No elements in Queue\";\n    }\n    return this.items[0];\n  }\n\n  isEmpty() {\n    return this.items.length === 0;\n  }\n\n  size() {\n    return this.items.length;\n  }\n}\n```\nExplanation: Uses a Javascript array to store the queue elements. `push` adds to the back, `shift` removes from the front, accessing `items[0]` peeks.",
+        "concepts": [
+          "Arrays",
+          "Data Structures",
+          "Object-oriented concepts"
+        ]
+      },
+      {
+        "title": "Bubble Sort Implementation",
+        "description": "Implement the Bubble Sort algorithm in Javascript to sort an array of numbers in ascending order.",
+        "example": {
+          "input": "[5, 1, 4, 2, 8]",
+          "output": "[1, 2, 4, 5, 8]"
+        },
+        "solution": "```javascript\nfunction bubbleSort(arr) {\n  let n = arr.length;\n  for (let i = 0; i < n - 1; i++) {\n    for (let j = 0; j < n - i - 1; j++) {\n      if (arr[j] > arr[j + 1]) {\n        // Swap arr[j] and arr[j+1]\n        let temp = arr[j];\n        arr[j] = arr[j + 1];\n        arr[j + 1] = temp;\n      }\n    }\n  }\n  return arr;\n}\n```\nExplanation: Iterates through the array multiple times, comparing adjacent elements and swapping them if they are in the wrong order.  The largest elements 'bubble' to the end of the array.",
+        "concepts": [
+          "Arrays",
+          "Sorting Algorithms"
+        ]
+      },
+      {
+        "title": "Binary Search Implementation",
+        "description": "Implement the Binary Search algorithm in Javascript to find the index of a given element in a sorted array. Return -1 if the element is not found.",
+        "example": {
+          "input": {
+            "arr": [
+              2,
+              5,
+              7,
+              8,
+              11,
+              12
+            ],
+            "target": 13
+          },
+          "output": -1
+        },
+        "solution": "```javascript\nfunction binarySearch(arr, target) {\n  let left = 0;\n  let right = arr.length - 1;\n\n  while (left <= right) {\n    let mid = Math.floor((left + right) / 2);\n\n    if (arr[mid] === target) {\n      return mid;\n    } else if (arr[mid] < target) {\n      left = mid + 1;\n    } else {\n      right = mid - 1;\n    }\n  }\n  return -1;\n}\n```\nExplanation: Repeatedly divides the search interval in half. If the middle element is the target, return its index. If the target is less than the middle element, search the left half. Otherwise, search the right half. Returns -1 if the target is not found.",
+        "concepts": [
+          "Arrays",
+          "Searching Algorithms"
+        ]
+      },
+      {
+        "title": "Read and Process a CSV File",
+        "description": "Write a function that reads a CSV file (simulated with a string), parses its content, and returns an array of objects where each object represents a row in the CSV file. The first row is the header.",
+        "example": {
+          "input": "name,age,city\\nJohn,30,New York\\nJane,25,London",
+          "output": "[{name: 'John', age: '30', city: 'New York'}, {name: 'Jane', age: '25', city: 'London'}]"
+        },
+        "solution": "```javascript\nfunction parseCSV(csvString) {\n  const lines = csvString.split('\\n');\n  const headers = lines[0].split(',');\n  const result = [];\n\n  for (let i = 1; i < lines.length; i++) {\n    const values = lines[i].split(',');\n    const obj = {};\n    for (let j = 0; j < headers.length; j++) {\n      obj[headers[j]] = values[j];\n    }\n    result.push(obj);\n  }\n\n  return result;\n}\n```\nExplanation: Splits the CSV string into lines, then splits each line into values based on commas. Creates objects from the headers and values.",
+        "concepts": [
+          "String manipulation",
+          "File handling (simulated)",
+          "Arrays",
+          "Object creation"
+        ]
+      },
+      {
+        "title": "Implement a Simple Error Logger",
+        "description": "Create a function `logError` that takes an error message as input. The function should append the error message, along with a timestamp, to a log file (simulated with an array). Implement a function `readLogs` to display the logged messages.",
+        "example": {
+          "input": "logError('Database connection failed'); readLogs()",
+          "output": "Outputs the logged messages to the console."
+        },
+        "solution": "```javascript\nlet logs = [];\n\nfunction logError(message) {\n  const timestamp = new Date().toISOString();\n  logs.push(`${timestamp}: ${message}`);\n}\n\nfunction readLogs() {\n  logs.forEach(log => console.log(log));\n}\n```\nExplanation: Simulates a log file using an array.  `logError` adds messages with timestamps to the array, and `readLogs` displays them.",
+        "concepts": [
+          "Error handling",
+          "Arrays",
+          "Date objects",
+          "Simulated file handling"
+        ]
+      },
+      {
+        "title": "Validate a Password",
+        "description": "Write a function `validatePassword` that checks if a password meets the following criteria: at least 8 characters long, contains at least one uppercase letter, one lowercase letter, and one digit.",
+        "example": {
+          "input": "P@sswOrd123",
+          "output": "true"
+        },
+        "solution": "```javascript\nfunction validatePassword(password) {\n  if (password.length < 8) return false;\n  if (!/[A-Z]/.test(password)) return false;\n  if (!/[a-z]/.test(password)) return false;\n  if (!/[0-9]/.test(password)) return false;\n  return true;\n}\n```\nExplanation: Uses regular expressions to test for the presence of uppercase letters, lowercase letters, and digits.",
+        "concepts": [
+          "String manipulation",
+          "Regular expressions"
+        ]
+      },
+      {
+        "title": "Calculate the Median of an Array",
+        "description": "Write a function that calculates the median of an array of numbers. The array may not be sorted.",
+        "example": {
+          "input": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "output": 3
+        },
+        "solution": "```javascript\nfunction calculateMedian(arr) {\n  const sortedArr = [...arr].sort((a, b) => a - b); // Create a copy to avoid mutating original array\n  const mid = Math.floor(sortedArr.length / 2);\n  if (sortedArr.length % 2 === 0) {\n    return (sortedArr[mid - 1] + sortedArr[mid]) / 2;\n  } else {\n    return sortedArr[mid];\n  }\n}\n```\nExplanation: Sorts the array, then finds the middle element (or the average of the two middle elements if the array has an even number of elements).  Uses the spread operator to avoid mutating the original array.",
+        "concepts": [
+          "Arrays",
+          "Sorting",
+          "Basic algorithms"
+        ]
+      },
+      {
+        "title": "Create a Simple Calculator Class",
+        "description": "Create a `Calculator` class with methods for addition, subtraction, multiplication, and division. Include error handling for division by zero.",
+        "example": {
+          "input": "new Calculator().divide(10, 0)",
+          "output": "Error: Division by zero!"
+        },
+        "solution": "```javascript\nclass Calculator {\n  add(a, b) {\n    return a + b;\n  }\n  subtract(a, b) {\n    return a - b;\n  }\n  multiply(a, b) {\n    return a * b;\n  }\n  divide(a, b) {\n    if (b === 0) {\n      return 'Error: Division by zero!';\n    }\n    return a / b;\n  }\n}\n```\nExplanation: Defines a class with basic arithmetic operations and includes error handling for division by zero.",
+        "concepts": [
+          "Object-oriented concepts",
+          "Error handling"
+        ]
+      },
+      {
+        "title": "Deep Copy an Object",
+        "description": "Implement a function that creates a deep copy of an object.  Do not use `JSON.parse(JSON.stringify(obj))`.",
+        "example": {
+          "input": "{ a: 1, b: { c: 2 } }",
+          "output": "{ a: 1, b: { c: 2 } }"
+        },
+        "solution": "```javascript\nfunction deepCopy(obj) {\n  if (typeof obj !== 'object' || obj === null) {\n    return obj;\n  }\n\n  const newObj = Array.isArray(obj) ? [] : {};\n\n  for (let key in obj) {\n    if (obj.hasOwnProperty(key)) {\n      newObj[key] = deepCopy(obj[key]);\n    }\n  }\n  return newObj;\n}\n```\nExplanation: Recursively copies the properties of an object, creating new objects for nested objects and arrays. `hasOwnProperty` is used to only iterate over the object's own properties.",
+        "concepts": [
+          "Object-oriented concepts",
+          "Recursion"
+        ]
+      },
+      {
+        "title": "Implement a Throttle Function",
+        "description": "Implement a throttle function that ensures a given function is only executed at most once within a specified duration.  The first invocation should execute immediately, and subsequent invocations within the duration should be ignored.",
+        "example": {
+          "input": "throttle(() => console.log('Hello'), 1000)",
+          "output": "The function will only log 'Hello' once per second."
+        },
+        "solution": "```javascript\nfunction throttle(func, delay) {\n  let lastCall = 0;\n  return function(...args) {\n    const now = new Date().getTime();\n    if (now - lastCall < delay) {\n      return;\n    }\n    lastCall = now;\n    return func(...args);\n  };\n}\n```\nExplanation: Tracks the last time the function was called.  If the current time is within the `delay` of the last call, the function is not executed.",
+        "concepts": [
+          "Functions",
+          "Closures",
+          "Timing"
+        ]
+      },
+      {
+        "title": "Debounce Function Implementation",
+        "description": "Implement a debounce function. Debouncing enforces that a function will not be called again until a certain amount of time has passed without it being called. As in, it 'pauses' execution until the user has stopped performing a given action for a time.",
+        "example": {
+          "input": "debounce(() => console.log('Running Debounced!'), 300)",
+          "output": "Function to be called only 300ms after the user stops running the function."
+        },
+        "solution": "```javascript\nfunction debounce(func, delay) {\n  let timeoutId;\n  return function(...args) {\n    clearTimeout(timeoutId);\n    timeoutId = setTimeout(() => {\n      func(...args);\n    }, delay);\n  };\n}\n```\nExplanation: Clear timeout prevents execution of the function and restarts the timeout if the function is called again before the delay.",
+        "concepts": [
+          "Functions",
+          "Closures",
+          "Timing"
+        ]
+      },
+      {
+        "title": "Calculate Fibonacci Sequence",
+        "description": "Write a function `fibonacci(n)` that calculates the nth number in the Fibonacci sequence using recursion.",
+        "example": {
+          "input": "fibonacci(7)",
+          "output": "13"
+        },
+        "solution": "```javascript\nfunction fibonacci(n) {\n  if (n <= 1) {\n    return n;\n  } else {\n    return fibonacci(n - 1) + fibonacci(n - 2);\n  }\n}\n```\nExplanation: Uses a recursive approach. The base cases are when n is 0 or 1, returning n. Otherwise, it calls itself with n-1 and n-2 and returns the sum.",
+        "concepts": [
+          "Recursion",
+          "Basic Algorithms"
+        ]
+      },
+      {
+        "title": "Find the First Non-Repeating Character in a String",
+        "description": "Write a function that finds the first non-repeating character in a string. If there is no non-repeating character, return null.",
+        "example": {
+          "input": "leetcode",
+          "output": "l"
+        },
+        "solution": "```javascript\nfunction firstNonRepeatingCharacter(str) {\n  const charCounts = {};\n  for (let char of str) {\n    charCounts[char] = (charCounts[char] || 0) + 1;\n  }\n\n  for (let char of str) {\n    if (charCounts[char] === 1) {\n      return char;\n    }\n  }\n  return null;\n}\n```\nExplanation: Uses a hash map to count the occurrences of each character in the string. Then, iterates through the string again and returns the first character with a count of 1.",
+        "concepts": [
+          "String manipulation",
+          "Hash maps"
+        ]
+      }
+    ],
+    "advanced": [
+      {
+        "title": "Sample Advanced Problem",
+        "description": "A sample advanced level problem for javascript",
+        "solution": "// Sample solution for javascript",
+        "concepts": [
+          "advanced_programming"
+        ]
+      }
+    ]
+  },
+  "cpp": {
+    "easy": [
+      {
+        "title": "Hello, World!",
+        "description": "Write a program that prints \"Hello, World!\" to the console.",
+        "example": "Output: Hello, World!",
+        "solution": "#include <iostream>\n\nint main() {\n  std::cout << \"Hello, World!\" << std::endl;\n  return 0;\n}\n/*Explanation: This program includes the iostream library for input/output operations. The main function is the entry point of the program. std::cout is used to print the string \"Hello, World!\" to the console, and std::endl adds a newline character.*/",
+        "concepts": [
+          "Basic syntax",
+          "Input/Output"
+        ]
+      },
+      {
+        "title": "Sum of Two Numbers",
+        "description": "Write a program that takes two integers as input and prints their sum.",
+        "example": "Input: 5 3\nOutput: 8",
+        "solution": "#include <iostream>\n\nint main() {\n  int num1, num2, sum;\n  std::cout << \"Enter two integers: \";\n  std::cin >> num1 >> num2;\n  sum = num1 + num2;\n  std::cout << \"Sum = \" << sum << std::endl;\n  return 0;\n}\n/*Explanation: The program declares three integer variables: num1, num2, and sum. It prompts the user to enter two integers, which are stored in num1 and num2 using std::cin. The sum of num1 and num2 is calculated and stored in the sum variable. Finally, the program prints the value of sum to the console.*/",
+        "concepts": [
+          "Variables",
+          "Data types",
+          "Operators",
+          "Input/Output"
+        ]
+      },
+      {
+        "title": "Area of a Rectangle",
+        "description": "Write a program that calculates and prints the area of a rectangle, given its length and width as input.",
+        "example": "Input: 4 5\nOutput: Area = 20",
+        "solution": "#include <iostream>\n\nint main() {\n  double length, width, area;\n  std::cout << \"Enter length and width: \";\n  std::cin >> length >> width;\n  area = length * width;\n  std::cout << \"Area = \" << area << std::endl;\n  return 0;\n}\n/*Explanation: The program uses double data type for length, width, and area to handle floating-point values. It takes length and width as input and calculates the area using the formula length * width. The calculated area is then printed to the console.*/",
+        "concepts": [
+          "Variables",
+          "Data types",
+          "Operators",
+          "Input/Output"
+        ]
+      },
+      {
+        "title": "Even or Odd",
+        "description": "Write a program that takes an integer as input and prints whether it is even or odd.",
+        "example": "Input: 7\nOutput: Odd",
+        "solution": "#include <iostream>\n\nint main() {\n  int num;\n  std::cout << \"Enter an integer: \";\n  std::cin >> num;\n  if (num % 2 == 0) {\n    std::cout << \"Even\" << std::endl;\n  } else {\n    std::cout << \"Odd\" << std::endl;\n  }\n  return 0;\n}\n/*Explanation: The program uses the modulo operator (%) to check if the number is divisible by 2. If the remainder is 0, the number is even; otherwise, it's odd. The if-else statement is used to print the appropriate output.*/",
+        "concepts": [
+          "Variables",
+          "Operators",
+          "Conditions",
+          "Input/Output"
+        ]
+      },
+      {
+        "title": "Factorial of a Number",
+        "description": "Write a program that calculates and prints the factorial of a given positive integer.",
+        "example": "Input: 5\nOutput: Factorial = 120",
+        "solution": "#include <iostream>\n\nint main() {\n  int num, factorial = 1;\n  std::cout << \"Enter a positive integer: \";\n  std::cin >> num;\n\n  if (num < 0) {\n    std::cout << \"Factorial is not defined for negative numbers.\" << std::endl;\n  } else {\n    for (int i = 1; i <= num; ++i) {\n      factorial *= i;\n    }\n    std::cout << \"Factorial = \" << factorial << std::endl;\n  }\n  return 0;\n}\n/*Explanation: The program uses a for loop to iterate from 1 to the given number. In each iteration, the factorial is multiplied by the current value of the loop counter. The program also handles the case where the input number is negative.*/",
+        "concepts": [
+          "Variables",
+          "Loops",
+          "Operators",
+          "Conditions",
+          "Input/Output"
+        ]
+      },
+      {
+        "title": "Print Numbers from 1 to N",
+        "description": "Write a program that takes an integer N as input and prints all numbers from 1 to N (inclusive).",
+        "example": "Input: 5\nOutput:\n1\n2\n3\n4\n5",
+        "solution": "#include <iostream>\n\nint main() {\n  int n;\n  std::cout << \"Enter an integer: \";\n  std::cin >> n;\n  for (int i = 1; i <= n; ++i) {\n    std::cout << i << std::endl;\n  }\n  return 0;\n}\n/*Explanation: The program uses a for loop to iterate from 1 to N. In each iteration, the current value of the loop counter (i) is printed to the console, followed by a newline character.*/",
+        "concepts": [
+          "Variables",
+          "Loops",
+          "Input/Output"
+        ]
+      },
+      {
+        "title": "Sum of Numbers from 1 to N",
+        "description": "Write a program that calculates and prints the sum of all numbers from 1 to N.",
+        "example": "Input: 5\nOutput: Sum = 15",
+        "solution": "#include <iostream>\n\nint main() {\n  int n, sum = 0;\n  std::cout << \"Enter an integer: \";\n  std::cin >> n;\n  for (int i = 1; i <= n; ++i) {\n    sum += i;\n  }\n  std::cout << \"Sum = \" << sum << std::endl;\n  return 0;\n}\n/*Explanation: The program uses a for loop to iterate from 1 to N. In each iteration, the current value of the loop counter (i) is added to the sum variable. The final value of sum is then printed to the console.*/",
+        "concepts": [
+          "Variables",
+          "Loops",
+          "Operators",
+          "Input/Output"
+        ]
+      },
+      {
+        "title": "Find the Maximum of Three Numbers",
+        "description": "Write a program that takes three numbers as input and prints the maximum of the three.",
+        "example": "Input: 10 5 20\nOutput: Maximum = 20",
+        "solution": "#include <iostream>\n#include <algorithm>\n\nint main() {\n  int num1, num2, num3;\n  std::cout << \"Enter three integers: \";\n  std::cin >> num1 >> num2 >> num3;\n  int max_num = std::max({num1, num2, num3});\n  std::cout << \"Maximum = \" << max_num << std::endl;\n  return 0;\n}\n/*Explanation:  The program takes three integers as input. It then uses the std::max function (from the <algorithm> header) to find the maximum of the three numbers.  The result is stored in max_num and printed to the console.*/",
+        "concepts": [
+          "Variables",
+          "Conditions",
+          "Operators",
+          "Input/Output"
+        ]
+      },
+      {
+        "title": "Simple Calculator",
+        "description": "Write a program that takes two numbers and an operator (+, -, *, /) as input and performs the corresponding operation.",
+        "example": "Input: 5 2 +\nOutput: 7",
+        "solution": "#include <iostream>\n\nint main() {\n  double num1, num2, result;\n  char op;\n  std::cout << \"Enter two numbers and an operator (+, -, *, /): \";\n  std::cin >> num1 >> num2 >> op;\n  switch (op) {\n    case '+':\n      result = num1 + num2;\n      break;\n    case '-':\n      result = num1 - num2;\n      break;\n    case '*':\n      result = num1 * num2;\n      break;\n    case '/':\n      if (num2 == 0) {\n        std::cout << \"Division by zero is not allowed.\" << std::endl;\n        return 1; // Exit with an error code\n      }\n      result = num1 / num2;\n      break;\n    default:\n      std::cout << \"Invalid operator.\" << std::endl;\n      return 1; // Exit with an error code\n  }\n  std::cout << \"Result = \" << result << std::endl;\n  return 0;\n}\n/*Explanation: The program takes two numbers (num1 and num2) and an operator (op) as input. It uses a switch statement to perform the corresponding operation based on the operator. The result is stored in the result variable and printed to the console. The program also handles the case where the user tries to divide by zero.*/",
+        "concepts": [
+          "Variables",
+          "Data types",
+          "Operators",
+          "Conditions",
+          "Input/Output",
+          "Switch Statement"
+        ]
+      },
+      {
+        "title": "Check if a Number is Positive, Negative, or Zero",
+        "description": "Write a program that takes a number as input and checks whether it is positive, negative, or zero.",
+        "example": "Input: -5\nOutput: Negative",
+        "solution": "#include <iostream>\n\nint main() {\n  int num;\n  std::cout << \"Enter a number: \";\n  std::cin >> num;\n  if (num > 0) {\n    std::cout << \"Positive\" << std::endl;\n  } else if (num < 0) {\n    std::cout << \"Negative\" << std::endl;\n  } else {\n    std::cout << \"Zero\" << std::endl;\n  }\n  return 0;\n}\n/*Explanation: The program takes a number as input and uses if-else if-else statements to check if the number is positive, negative, or zero. The corresponding output is printed to the console.*/",
+        "concepts": [
+          "Variables",
+          "Conditions",
+          "Input/Output"
+        ]
+      },
+      {
+        "title": "Area of a Circle (using a function)",
+        "description": "Write a function that calculates and returns the area of a circle given its radius.  Then, write a main function that takes the radius as input and prints the circle's area by calling this function.",
+        "example": "Input: 5\nOutput: Area = 78.5398",
+        "solution": "#include <iostream>\n#include <cmath>\n\ndouble calculateArea(double radius) {\n  return M_PI * radius * radius;\n}\n\nint main() {\n  double radius;\n  std::cout << \"Enter the radius: \";\n  std::cin >> radius;\n  double area = calculateArea(radius);\n  std::cout << \"Area = \" << area << std::endl;\n  return 0;\n}\n/*Explanation: The `calculateArea` function takes the radius as input and returns the area of the circle.  `M_PI` is a constant from the `cmath` library representing the value of pi. The main function takes the radius as input from the user, calls the `calculateArea` function, and prints the returned area.*/",
+        "concepts": [
+          "Functions",
+          "Variables",
+          "Data types",
+          "Operators",
+          "Input/Output"
+        ]
+      },
+      {
+        "title": "Convert Celsius to Fahrenheit (using a function)",
+        "description": "Write a function that converts Celsius to Fahrenheit using the formula: Fahrenheit = (Celsius * 9/5) + 32. The main function takes Celsius as input and outputs Fahrenheit by calling the function.",
+        "example": "Input: 25\nOutput: Fahrenheit = 77",
+        "solution": "#include <iostream>\n\ndouble celsiusToFahrenheit(double celsius) {\n  return (celsius * 9.0/5.0) + 32.0;\n}\n\nint main() {\n  double celsius;\n  std::cout << \"Enter temperature in Celsius: \";\n  std::cin >> celsius;\n  double fahrenheit = celsiusToFahrenheit(celsius);\n  std::cout << \"Fahrenheit = \" << fahrenheit << std::endl;\n  return 0;\n}\n/*Explanation: The celsiusToFahrenheit function calculates the equivalent Fahrenheit temperature from a given Celsius temperature based on the conversion formula. The main function prompts the user to enter the Celsius temperature, calls the conversion function, and displays the resulting Fahrenheit temperature.*/",
+        "concepts": [
+          "Functions",
+          "Variables",
+          "Data types",
+          "Operators",
+          "Input/Output"
+        ]
+      },
+      {
+        "title": "Prime Number Check (using a function)",
+        "description": "Write a function that checks whether a number is prime. The main function will take user input and call this function to determine if the number is prime or not and print the result.",
+        "example": "Input: 17\nOutput: Prime",
+        "solution": "#include <iostream>\n\nbool isPrime(int num) {\n  if (num <= 1) return false;\n  for (int i = 2; i * i <= num; ++i) {\n    if (num % i == 0) return false;\n  }\n  return true;\n}\n\nint main() {\n  int num;\n  std::cout << \"Enter an integer: \";\n  std::cin >> num;\n  if (isPrime(num)) {\n    std::cout << \"Prime\" << std::endl;\n  } else {\n    std::cout << \"Not Prime\" << std::endl;\n  }\n  return 0;\n}\n/*Explanation: The isPrime function determines if the given integer is a prime number. It iterates from 2 to the square root of the number. If it finds a factor, the number is not prime. The main function reads the number and calls the isPrime function, printing whether the given number is prime or not.*/",
+        "concepts": [
+          "Functions",
+          "Variables",
+          "Loops",
+          "Conditions",
+          "Input/Output",
+          "Boolean"
+        ]
+      },
+      {
+        "title": "Reverse a Number",
+        "description": "Write a program that takes an integer as input and prints its reverse.",
+        "example": "Input: 12345\nOutput: 54321",
+        "solution": "#include <iostream>\n\nint main() {\n  int num, reversed_num = 0, remainder;\n  std::cout << \"Enter an integer: \";\n  std::cin >> num;\n\n  while (num != 0) {\n    remainder = num % 10;\n    reversed_num = reversed_num * 10 + remainder;\n    num /= 10;\n  }\n\n  std::cout << \"Reversed Number = \" << reversed_num << std::endl;\n  return 0;\n}\n/*Explanation: The program takes an integer as input. The `while` loop iterates until the number is reduced to zero.  In each iteration, it extracts the last digit (remainder), adds it to the `reversed_num` after multiplying `reversed_num` by 10 to shift the digits, and then removes the last digit from the original number.*/",
+        "concepts": [
+          "Variables",
+          "Loops",
+          "Operators",
+          "Input/Output"
+        ]
+      },
+      {
+        "title": "Fibonacci Sequence",
+        "description": "Write a program that generates the Fibonacci sequence up to a given number of terms.",
+        "example": "Input: 7\nOutput: 0 1 1 2 3 5 8",
+        "solution": "#include <iostream>\n\nint main() {\n  int n, t1 = 0, t2 = 1, nextTerm = 0;\n  std::cout << \"Enter the number of terms: \";\n  std::cin >> n;\n\n  std::cout << \"Fibonacci Series: \";\n\n  for (int i = 1; i <= n; ++i) {\n    if(i == 1) {\n      std::cout << t1 << \" \";\n      continue;\n    }\n    if(i == 2) {\n      std::cout << t2 << \" \";\n      continue;\n    }\n    nextTerm = t1 + t2;\n    t1 = t2;\n    t2 = nextTerm;\n    \n    std::cout << nextTerm << \" \";\n  }\n  std::cout << std::endl;\n  return 0;\n}\n/*Explanation: The program initializes the first two terms of the Fibonacci sequence (t1 and t2) to 0 and 1 respectively. It then uses a for loop to generate the remaining terms. In each iteration, the next term is calculated by adding the previous two terms. The program prints each term to the console.*/",
+        "concepts": [
+          "Variables",
+          "Loops",
+          "Input/Output"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "title": "Reverse Words in a String",
+        "description": "Given a string, reverse the order of words in the string. Assume that words are separated by single spaces.",
+        "example": {
+          "input": "the sky is blue",
+          "output": "blue is sky the"
+        },
+        "solution": "#include <iostream>\n#include <string>\n#include <algorithm>\n#include <vector>\n\nusing namespace std;\n\nstring reverseWords(string s) {\n    vector<string> words;\n    string word;\n    for (char c : s) {\n        if (c == ' ') {\n            if (!word.empty()) {\n                words.push_back(word);\n                word = \"\";\n            }\n        } else {\n            word += c;\n        }\n    }\n    if (!word.empty()) {\n        words.push_back(word);\n    }\n    \n    reverse(words.begin(), words.end());\n    \n    string result = \"\";\n    for (size_t i = 0; i < words.size(); ++i) {\n        result += words[i];\n        if (i < words.size() - 1) {\n            result += \" \";\n        }\n    }\n    return result;\n}\n\nint main() {\n    string input = \"the sky is blue\";\n    cout << reverseWords(input) << endl; // Output: blue is sky the\n    return 0;\n}\n\n/*Explanation:  We split the string into words, store them in a vector, reverse the vector, and then reconstruct the string from the reversed vector.*/",
+        "concepts": [
+          "string manipulation",
+          "vector",
+          "algorithm",
+          "string parsing"
+        ]
+      },
+      {
+        "title": "Find the Missing Number",
+        "description": "Given an array containing n distinct numbers taken from 0, 1, 2, ..., n, find the one that is missing from the array.",
+        "example": {
+          "input": "[3, 0, 1]",
+          "output": "2"
+        },
+        "solution": "#include <iostream>\n#include <vector>\n#include <numeric>\n\nusing namespace std;\n\nint missingNumber(vector<int>& nums) {\n    int n = nums.size();\n    int expectedSum = n * (n + 1) / 2;\n    int actualSum = accumulate(nums.begin(), nums.end(), 0);\n    return expectedSum - actualSum;\n}\n\nint main() {\n    vector<int> nums = {3, 0, 1};\n    cout << missingNumber(nums) << endl; // Output: 2\n    return 0;\n}\n\n/*Explanation: The sum of numbers from 0 to n can be calculated using the formula n*(n+1)/2. We calculate the expected sum and subtract the actual sum of the elements in the array to find the missing number.*/",
+        "concepts": [
+          "arrays",
+          "arithmetic",
+          "numeric"
+        ]
+      },
+      {
+        "title": "Implement a Stack using Arrays",
+        "description": "Implement a stack data structure using arrays with push, pop, peek, and isEmpty operations.",
+        "example": {
+          "input": "push(1), push(2), peek(), pop(), isEmpty()",
+          "output": "2, 2, false"
+        },
+        "solution": "#include <iostream>\n#include <vector>\n\nusing namespace std;\n\nclass Stack {\nprivate:\n    vector<int> data;\npublic:\n    void push(int value) {\n        data.push_back(value);\n    }\n    \n    int pop() {\n        if (isEmpty()) {\n            return -1; // Or throw an exception\n        }\n        int top = data.back();\n        data.pop_back();\n        return top;\n    }\n    \n    int peek() {\n        if (isEmpty()) {\n            return -1; // Or throw an exception\n        }\n        return data.back();\n    }\n    \n    bool isEmpty() {\n        return data.empty();\n    }\n};\n\nint main() {\n    Stack s;\n    s.push(1);\n    s.push(2);\n    cout << s.peek() << endl;  // Output: 2\n    cout << s.pop() << endl;   // Output: 2\n    cout << s.isEmpty() << endl; // Output: 0 (false)\n    return 0;\n}\n\n/*Explanation:  We use a vector to store the stack elements. The push operation adds an element to the end of the vector. The pop operation removes the last element.  The peek operation returns the last element without removing it.  The isEmpty operation checks if the vector is empty.*/",
+        "concepts": [
+          "arrays",
+          "data structures",
+          "stack",
+          "object-oriented programming"
+        ]
+      },
+      {
+        "title": "Basic File Reader",
+        "description": "Create a program that reads a text file and prints each line to the console.",
+        "example": {
+          "input": "file.txt containing: 'Hello World\\nThis is a test'",
+          "output": "Hello World\\nThis is a test"
+        },
+        "solution": "#include <iostream>\n#include <fstream>\n#include <string>\n\nusing namespace std;\n\nint main() {\n    ifstream inputFile(\"file.txt\");\n    \n    if (!inputFile.is_open()) {\n        cerr << \"Error opening file!\" << endl;\n        return 1;\n    }\n    \n    string line;\n    while (getline(inputFile, line)) {\n        cout << line << endl;\n    }\n    \n    inputFile.close();\n    return 0;\n}\n\n/*Explanation: The program opens the file, reads each line using getline, and prints it to the console.  It also includes error handling to check if the file was opened successfully.*/",
+        "concepts": [
+          "file handling",
+          "input/output",
+          "string"
+        ]
+      },
+      {
+        "title": "Simple Text Parser",
+        "description": "Parse a line of comma-separated values (CSV) into individual values.",
+        "example": {
+          "input": "\"John,Doe,30,New York\"",
+          "output": "John\\nDoe\\n30\\nNew York"
+        },
+        "solution": "#include <iostream>\n#include <string>\n#include <vector>\n#include <sstream>\n\nusing namespace std;\n\nvector<string> parseCSV(string line) {\n    vector<string> values;\n    stringstream ss(line);\n    string value;\n    \n    while (getline(ss, value, ',')) {\n        values.push_back(value);\n    }\n    \n    return values;\n}\n\nint main() {\n    string csvLine = \"John,Doe,30,New York\";\n    vector<string> parsedValues = parseCSV(csvLine);\n    \n    for (const string& val : parsedValues) {\n        cout << val << endl;\n    }\n    return 0;\n}\n\n/*Explanation: The program uses a stringstream to parse the CSV line.  It reads each value separated by a comma and stores it in a vector. The vector is then iterated over, printing each value.*/",
+        "concepts": [
+          "string manipulation",
+          "string parsing",
+          "vector"
+        ]
+      },
+      {
+        "title": "Bubble Sort Implementation",
+        "description": "Implement the bubble sort algorithm to sort an array of integers in ascending order.",
+        "example": {
+          "input": "[5, 1, 4, 2, 8]",
+          "output": "[1, 2, 4, 5, 8]"
+        },
+        "solution": "#include <iostream>\n#include <vector>\n\nusing namespace std;\n\nvoid bubbleSort(vector<int>& arr) {\n    int n = arr.size();\n    for (int i = 0; i < n - 1; i++) {\n        for (int j = 0; j < n - i - 1; j++) {\n            if (arr[j] > arr[j + 1]) {\n                swap(arr[j], arr[j + 1]);\n            }\n        }\n    }\n}\n\nint main() {\n    vector<int> arr = {5, 1, 4, 2, 8};\n    bubbleSort(arr);\n    for (int num : arr) {\n        cout << num << \" \";\n    }\n    cout << endl; // Output: 1 2 4 5 8\n    return 0;\n}\n\n/*Explanation: Bubble sort repeatedly steps through the list, compares adjacent elements and swaps them if they are in the wrong order.  The largest element 'bubbles' to the end of the list in each pass.*/",
+        "concepts": [
+          "sorting",
+          "arrays",
+          "algorithms"
+        ]
+      },
+      {
+        "title": "Linear Search Implementation",
+        "description": "Implement the linear search algorithm to find the index of a given element in an array. Return -1 if the element is not found.",
+        "example": {
+          "input": "array: [10, 20, 30, 40, 50], target: 30",
+          "output": "2"
+        },
+        "solution": "#include <iostream>\n#include <vector>\n\nusing namespace std;\n\nint linearSearch(vector<int>& arr, int target) {\n    for (int i = 0; i < arr.size(); i++) {\n        if (arr[i] == target) {\n            return i;\n        }\n    }\n    return -1;\n}\n\nint main() {\n    vector<int> arr = {10, 20, 30, 40, 50};\n    int target = 30;\n    cout << linearSearch(arr, target) << endl; // Output: 2\n    return 0;\n}\n\n/*Explanation:  Linear search iterates through the array and compares each element with the target. If the target is found, its index is returned.  If the target is not found after iterating through the entire array, -1 is returned.*/",
+        "concepts": [
+          "searching",
+          "arrays",
+          "algorithms"
+        ]
+      },
+      {
+        "title": "Calculate Average of Numbers from File",
+        "description": "Read a file containing a list of numbers (one number per line) and calculate the average of those numbers.",
+        "example": {
+          "input": "numbers.txt containing: '10\\n20\\n30\\n40'",
+          "output": "25"
+        },
+        "solution": "#include <iostream>\n#include <fstream>\n#include <string>\n#include <numeric>\n#include <vector>\n\nusing namespace std;\n\nint main() {\n    ifstream inputFile(\"numbers.txt\");\n    \n    if (!inputFile.is_open()) {\n        cerr << \"Error opening file!\" << endl;\n        return 1;\n    }\n    \n    vector<int> numbers;\n    string line;\n    while (getline(inputFile, line)) {\n        try {\n            numbers.push_back(stoi(line));\n        } catch (const invalid_argument& e) {\n            cerr << \"Invalid number in file: \" << line << endl;\n            inputFile.close();\n            return 1;\n        }\n    }\n    \n    inputFile.close();\n    \n    if (numbers.empty()) {\n        cout << \"No numbers found in the file.\" << endl;\n        return 0;\n    }\n    \n    double sum = accumulate(numbers.begin(), numbers.end(), 0.0);\n    double average = sum / numbers.size();\n    \n    cout << average << endl; // Output: 25\n    return 0;\n}\n\n/*Explanation: The program reads numbers from the file, converts them to integers using stoi (with error handling), stores them in a vector, and then calculates and prints the average.*/",
+        "concepts": [
+          "file handling",
+          "error handling",
+          "numeric",
+          "string conversion",
+          "vector"
+        ]
+      },
+      {
+        "title": "String Palindrome Check",
+        "description": "Write a function that checks if a given string is a palindrome (reads the same forwards and backward, ignoring spaces and case).",
+        "example": {
+          "input": "\"Race car\"",
+          "output": "true"
+        },
+        "solution": "#include <iostream>\n#include <string>\n#include <algorithm>\n\nusing namespace std;\n\nbool isPalindrome(string s) {\n    string cleanString = \"\";\n    for (char c : s) {\n        if (isalnum(c)) {\n            cleanString += tolower(c);\n        }\n    }\n    \n    string reversedString = cleanString;\n    reverse(reversedString.begin(), reversedString.end());\n    \n    return cleanString == reversedString;\n}\n\nint main() {\n    string input = \"Race car\";\n    cout << (isPalindrome(input) ? \"true\" : \"false\") << endl; // Output: true\n    return 0;\n}\n\n/*Explanation:  The function first removes non-alphanumeric characters and converts the string to lowercase.  Then it reverses the cleaned string and compares it to the original cleaned string.*/",
+        "concepts": [
+          "string manipulation",
+          "string comparison",
+          "algorithms"
+        ]
+      },
+      {
+        "title": "Simple Calculator Class",
+        "description": "Create a class named Calculator with methods for addition, subtraction, multiplication, and division. Include error handling for division by zero.",
+        "example": {
+          "input": "Calculator c; c.divide(10, 0)",
+          "output": "Error: Division by zero"
+        },
+        "solution": "#include <iostream>\n#include <stdexcept>\n\nusing namespace std;\n\nclass Calculator {\npublic:\n    double add(double a, double b) {\n        return a + b;\n    }\n    \n    double subtract(double a, double b) {\n        return a - b;\n    }\n    \n    double multiply(double a, double b) {\n        return a * b;\n    }\n    \n    double divide(double a, double b) {\n        if (b == 0) {\n            throw invalid_argument(\"Division by zero\");\n        }\n        return a / b;\n    }\n};\n\nint main() {\n    Calculator c;\n    try {\n        cout << c.divide(10, 2) << endl;  // Output: 5\n        cout << c.divide(10, 0) << endl;  // This will throw an exception\n    } catch (const invalid_argument& e) {\n        cerr << \"Error: \" << e.what() << endl; // Output: Error: Division by zero\n    }\n    return 0;\n}\n\n/*Explanation: The Calculator class provides basic arithmetic operations.  The divide method includes exception handling to prevent division by zero.  The main function demonstrates how to use the class and handle the exception.*/",
+        "concepts": [
+          "object-oriented programming",
+          "error handling",
+          "classes",
+          "methods"
+        ]
+      },
+      {
+        "title": "Fibonacci Sequence Generator",
+        "description": "Generate the Fibonacci sequence up to a specified number of terms.",
+        "example": {
+          "input": "n = 10",
+          "output": "[0, 1, 1, 2, 3, 5, 8, 13, 21, 34]"
+        },
+        "solution": "#include <iostream>\n#include <vector>\n\nusing namespace std;\n\nvector<int> fibonacci(int n) {\n    vector<int> result;\n    if (n <= 0) {\n        return result;\n    }\n    \n    result.push_back(0);\n    if (n == 1) {\n        return result;\n    }\n    \n    result.push_back(1);\n    if (n == 2) {\n        return result;\n    }\n    \n    for (int i = 2; i < n; i++) {\n        result.push_back(result[i - 1] + result[i - 2]);\n    }\n    \n    return result;\n}\n\nint main() {\n    int n = 10;\n    vector<int> sequence = fibonacci(n);\n    for (int num : sequence) {\n        cout << num << \" \";\n    }\n    cout << endl; // Output: 0 1 1 2 3 5 8 13 21 34\n    return 0;\n}\n\n/*Explanation: The function generates the Fibonacci sequence up to n terms using a loop. It stores the sequence in a vector and returns it.*/",
+        "concepts": [
+          "arrays",
+          "algorithms",
+          "sequences"
+        ]
+      },
+      {
+        "title": "Remove Duplicates from a Sorted Array",
+        "description": "Given a sorted array, remove the duplicates in-place such that each element appears only once. Return the new length of the array. Do not allocate extra space for another array.",
+        "example": {
+          "input": "[1, 1, 2, 2, 3, 4, 4, 5]",
+          "output": "5, modified array: [1, 2, 3, 4, 5, _, _, _]"
+        },
+        "solution": "#include <iostream>\n#include <vector>\n\nusing namespace std;\n\nint removeDuplicates(vector<int>& nums) {\n    if (nums.empty()) {\n        return 0;\n    }\n    \n    int k = 1; // Index of the next unique element\n    for (int i = 1; i < nums.size(); i++) {\n        if (nums[i] != nums[i - 1]) {\n            nums[k] = nums[i];\n            k++;\n        }\n    }\n    return k;\n}\n\nint main() {\n    vector<int> nums = {1, 1, 2, 2, 3, 4, 4, 5};\n    int newLength = removeDuplicates(nums);\n    cout << newLength << endl; // Output: 5\n\n    // Print the modified array (up to the new length)\n    for (int i = 0; i < newLength; ++i) {\n        cout << nums[i] << \" \";\n    }\n    cout << endl; // Output: 1 2 3 4 5\n    return 0;\n}\n\n/*Explanation: The function iterates through the sorted array. If it encounters a new unique element, it places it at the index k and increments k. The function returns k, which represents the new length of the array with duplicates removed (in-place).*/",
+        "concepts": [
+          "arrays",
+          "algorithms",
+          "in-place modification"
+        ]
+      },
+      {
+        "title": "Calculate the Mode of an Array",
+        "description": "Given an array of integers, find the mode (the value that appears most frequently).  If there are multiple modes, return any one of them.",
+        "example": {
+          "input": "[1, 2, 2, 3, 3, 3, 4, 4]",
+          "output": "3"
+        },
+        "solution": "#include <iostream>\n#include <vector>\n#include <map>\n\nusing namespace std;\n\nint findMode(vector<int>& arr) {\n    map<int, int> counts;\n    for (int num : arr) {\n        counts[num]++;\n    }\n    \n    int mode = -1;\n    int maxCount = 0;\n    for (auto const& [num, count] : counts) {\n        if (count > maxCount) {\n            maxCount = count;\n            mode = num;\n        }\n    }\n    return mode;\n}\n\nint main() {\n    vector<int> arr = {1, 2, 2, 3, 3, 3, 4, 4};\n    cout << findMode(arr) << endl; // Output: 3\n    return 0;\n}\n\n/*Explanation: The function uses a map to store the frequency of each number in the array. It then iterates through the map to find the number with the highest frequency, which is the mode.*/",
+        "concepts": [
+          "arrays",
+          "maps",
+          "algorithms"
+        ]
+      },
+      {
+        "title": "Implement a Simple Caesar Cipher",
+        "description": "Implement a Caesar cipher for encrypting and decrypting text. The Caesar cipher is a simple substitution cipher where each letter in the plaintext is replaced by a letter some fixed number of positions down the alphabet.",
+        "example": {
+          "input": "plaintext: \"hello\", key: 3",
+          "output": "ciphertext: \"khoor\", decryptedtext: \"hello\""
+        },
+        "solution": "#include <iostream>\n#include <string>\n\nusing namespace std;\n\nstring caesarCipher(string text, int key, bool encrypt) {\n    string result = \"\";\n    for (char c : text) {\n        if (isalpha(c)) {\n            char base = isupper(c) ? 'A' : 'a';\n            int offset = (c - base + key) % 26;\n            if (offset < 0) {\n              offset += 26;\n            }\n            result += (char)(base + offset);\n        } else {\n            result += c;\n        }\n    }\n    return result;\n}\n\nstring encryptCaesar(string text, int key) {\n    return caesarCipher(text, key, true);\n}\n\nstring decryptCaesar(string text, int key) {\n  return caesarCipher(text, -key, false);\n}\n\nint main() {\n    string plaintext = \"hello\";\n    int key = 3;\n    string ciphertext = encryptCaesar(plaintext, key);\n    string decryptedtext = decryptCaesar(ciphertext, key);\n\n    cout << \"Plaintext: \" << plaintext << endl;\n    cout << \"Ciphertext: \" << ciphertext << endl;\n    cout << \"Decrypted text: \" << decryptedtext << endl;\n\n    // Output:\n    // Plaintext: hello\n    // Ciphertext: khoor\n    // Decrypted text: hello\n\n    return 0;\n}\n\n/*Explanation: The function iterates through the text. If a character is an alphabet, determine the offset and apply the key for either encryption or decryption. The key shifts the alphabet to encrypt and -key reverses the shift to decrypt*/",
+        "concepts": [
+          "string manipulation",
+          "algorithms",
+          "encryption"
+        ]
+      },
+      {
+        "title": "Word Frequency Counter",
+        "description": "Read a text file and count the frequency of each word in the file. Ignore punctuation and case.",
+        "example": {
+          "input": "file.txt containing: \"Hello world, hello World!\"",
+          "output": "{hello: 2, world: 2}"
+        },
+        "solution": "#include <iostream>\n#include <fstream>\n#include <string>\n#include <sstream>\n#include <map>\n#include <algorithm>\n\nusing namespace std;\n\nstring cleanWord(string word) {\n    string clean = \"\";\n    for (char c : word) {\n        if (isalnum(c)) {\n            clean += tolower(c);\n        }\n    }\n    return clean;\n}\n\nint main() {\n    ifstream inputFile(\"file.txt\");\n    if (!inputFile.is_open()) {\n        cerr << \"Error opening file!\" << endl;\n        return 1;\n    }\n\n    map<string, int> wordCounts;\n    string line;\n    while (getline(inputFile, line)) {\n        stringstream ss(line);\n        string word;\n        while (ss >> word) {\n            string cleanedWord = cleanWord(word);\n            if (!cleanedWord.empty()) {\n                wordCounts[cleanedWord]++;\n            }\n        }\n    }\n\n    inputFile.close();\n\n    for (auto const& [word, count] : wordCounts) {\n        cout << word << \": \" << count << endl;\n    }\n\n    //Expected Output: \n    //hello: 2\n    //world: 2\n    return 0;\n}\n\n/*Explanation:  The program reads the file line by line, splits each line into words using a stringstream.  For each word, it removes punctuation and converts it to lowercase. It then increments the count of the cleaned word in a map. Finally, it prints the word counts from the map.*/",
+        "concepts": [
+          "file handling",
+          "string manipulation",
+          "maps",
+          "string parsing"
+        ]
+      }
+    ],
+    "advanced": [
+      {
+        "title": "Sample Advanced Problem",
+        "description": "A sample advanced level problem for cpp",
+        "solution": "// Sample solution for cpp",
+        "concepts": [
+          "advanced_programming"
+        ]
+      }
+    ]
+  },
+  "c": {
+    "easy": [
+      {
+        "title": "Hello, World!",
+        "description": "Write a program that prints \"Hello, World!\" to the console.",
+        "example": "Output: Hello, World!",
+        "solution": "#include <stdio.h>\n\nint main() {\n  printf(\"Hello, World!\\n\");\n  return 0;\n}\n/*Explanation: This program includes the standard input/output library (stdio.h). The main function is the entry point of the program.  printf is used to print the specified string to the console.  The \\n adds a newline character.*/",
+        "concepts": [
+          "printf",
+          "stdio.h",
+          "main function",
+          "return 0"
+        ]
+      },
+      {
+        "title": "Sum of Two Numbers",
+        "description": "Write a program that takes two integer inputs from the user and prints their sum.",
+        "example": "Input: 5 3\nOutput: 8",
+        "solution": "#include <stdio.h>\n\nint main() {\n  int num1, num2, sum;\n  printf(\"Enter two integers: \");\n  scanf(\"%d %d\", &num1, &num2);\n  sum = num1 + num2;\n  printf(\"Sum: %d\\n\", sum);\n  return 0;\n}\n/*Explanation: This program declares three integer variables: num1, num2, and sum. It prompts the user to enter two integers, reads them using scanf, calculates their sum, and prints the result using printf.*/",
+        "concepts": [
+          "scanf",
+          "int",
+          "variables",
+          "arithmetic operators",
+          "input/output"
+        ]
+      },
+      {
+        "title": "Calculate Area of a Rectangle",
+        "description": "Write a program that takes the length and width of a rectangle as input and calculates its area.",
+        "example": "Input: 4 6\nOutput: Area: 24",
+        "solution": "#include <stdio.h>\n\nint main() {\n  float length, width, area;\n  printf(\"Enter length and width: \");\n  scanf(\"%f %f\", &length, &width);\n  area = length * width;\n  printf(\"Area: %.2f\\n\", area);\n  return 0;\n}\n/*Explanation:  Uses float data type for length, width, and area to handle decimal values.  Calculates area and prints with two decimal places (%.2f).*/",
+        "concepts": [
+          "float",
+          "scanf",
+          "printf",
+          "arithmetic operators"
+        ]
+      },
+      {
+        "title": "Even or Odd",
+        "description": "Write a program that takes an integer as input and prints whether it is even or odd.",
+        "example": "Input: 7\nOutput: Odd",
+        "solution": "#include <stdio.h>\n\nint main() {\n  int num;\n  printf(\"Enter an integer: \");\n  scanf(\"%d\", &num);\n  if (num % 2 == 0) {\n    printf(\"Even\\n\");\n  } else {\n    printf(\"Odd\\n\");\n  }\n  return 0;\n}\n/*Explanation: This program uses the modulo operator (%) to determine if the number is even or odd. If the remainder of the division by 2 is 0, it's even; otherwise, it's odd.*/",
+        "concepts": [
+          "if-else",
+          "modulo operator",
+          "conditional statements"
+        ]
+      },
+      {
+        "title": "Print Numbers from 1 to N",
+        "description": "Write a program that takes an integer N as input and prints all numbers from 1 to N.",
+        "example": "Input: 5\nOutput: 1 2 3 4 5",
+        "solution": "#include <stdio.h>\n\nint main() {\n  int n, i;\n  printf(\"Enter an integer: \");\n  scanf(\"%d\", &n);\n  for (i = 1; i <= n; i++) {\n    printf(\"%d \", i);\n  }\n  printf(\"\\n\");\n  return 0;\n}\n/*Explanation:  Uses a for loop to iterate from 1 to N. Prints each number followed by a space.*/",
+        "concepts": [
+          "for loop",
+          "loops",
+          "iteration"
+        ]
+      },
+      {
+        "title": "Calculate Factorial",
+        "description": "Write a program that calculates the factorial of a given number using a loop.",
+        "example": "Input: 5\nOutput: 120",
+        "solution": "#include <stdio.h>\n\nint main() {\n  int n, i;\n  unsigned long long factorial = 1; // Use unsigned long long for larger factorials\n\n  printf(\"Enter an integer: \");\n  scanf(\"%d\", &n);\n\n  if (n < 0) {\n    printf(\"Factorial is not defined for negative numbers.\\n\");\n  } else {\n    for (i = 1; i <= n; i++) {\n      factorial *= i;\n    }\n    printf(\"Factorial of %d = %llu\\n\", n, factorial);\n  }\n\n  return 0;\n}\n/*Explanation: This program calculates the factorial of a number. Handles the case where the input is negative.  Uses unsigned long long to accommodate larger factorials.*/",
+        "concepts": [
+          "for loop",
+          "factorial",
+          "unsigned long long",
+          "error handling"
+        ]
+      },
+      {
+        "title": "Find the Largest Number",
+        "description": "Write a program that takes three numbers as input and prints the largest among them.",
+        "example": "Input: 10 5 20\nOutput: 20",
+        "solution": "#include <stdio.h>\n\nint main() {\n  int num1, num2, num3;\n  printf(\"Enter three numbers: \");\n  scanf(\"%d %d %d\", &num1, &num2, &num3);\n\n  if (num1 >= num2 && num1 >= num3) {\n    printf(\"%d\\n\", num1);\n  } else if (num2 >= num1 && num2 >= num3) {\n    printf(\"%d\\n\", num2);\n  } else {\n    printf(\"%d\\n\", num3);\n  }\n  return 0;\n}\n/*Explanation:  Compares the three numbers using if-else if-else statements to determine the largest.*/",
+        "concepts": [
+          "if-else if-else",
+          "comparison operators"
+        ]
+      },
+      {
+        "title": "Simple Function: Add Two Numbers",
+        "description": "Write a function that takes two integers as input and returns their sum. Then, write a main function to call this function and print the result.",
+        "example": "Input: 3 7\nOutput: 10",
+        "solution": "#include <stdio.h>\n\nint add(int a, int b) {\n  return a + b;\n}\n\nint main() {\n  int num1, num2, sum;\n  printf(\"Enter two integers: \");\n  scanf(\"%d %d\", &num1, &num2);\n  sum = add(num1, num2);\n  printf(\"Sum: %d\\n\", sum);\n  return 0;\n}\n/*Explanation: Defines a function 'add' that takes two integer arguments and returns their sum. The main function calls this function to calculate the sum of the input numbers.*/",
+        "concepts": [
+          "functions",
+          "function definition",
+          "function call",
+          "return statement"
+        ]
+      },
+      {
+        "title": "Celsius to Fahrenheit Conversion",
+        "description": "Write a program that converts a temperature from Celsius to Fahrenheit.",
+        "example": "Input: 25\nOutput: 77.00",
+        "solution": "#include <stdio.h>\n\nint main() {\n  float celsius, fahrenheit;\n  printf(\"Enter temperature in Celsius: \");\n  scanf(\"%f\", &celsius);\n  fahrenheit = (celsius * 9.0 / 5.0) + 32.0;\n  printf(\"Temperature in Fahrenheit: %.2f\\n\", fahrenheit);\n  return 0;\n}\n/*Explanation:  Converts Celsius to Fahrenheit using the formula F = (C * 9/5) + 32.  Uses float data type for accurate representation of temperatures. Prints with two decimal places.*/",
+        "concepts": [
+          "float",
+          "arithmetic operators",
+          "formula implementation"
+        ]
+      },
+      {
+        "title": "Calculate Average",
+        "description": "Write a program that takes 5 numbers as input and calculates their average.",
+        "example": "Input: 1 2 3 4 5\nOutput: Average: 3.00",
+        "solution": "#include <stdio.h>\n\nint main() {\n  float num1, num2, num3, num4, num5, average;\n  printf(\"Enter 5 numbers: \");\n  scanf(\"%f %f %f %f %f\", &num1, &num2, &num3, &num4, &num5);\n  average = (num1 + num2 + num3 + num4 + num5) / 5.0;\n  printf(\"Average: %.2f\\n\", average);\n  return 0;\n}\n/*Explanation: Takes 5 float inputs, calculates their sum, and then divides by 5 to find the average.  Prints the average with two decimal places.*/",
+        "concepts": [
+          "float",
+          "average calculation",
+          "arithmetic operators"
+        ]
+      },
+      {
+        "title": "Sum of Even Numbers",
+        "description": "Write a program to find the sum of all even numbers between 1 and N (inclusive), where N is an input.",
+        "example": "Input: 10\nOutput: 30",
+        "solution": "#include <stdio.h>\n\nint main() {\n  int n, i, sum = 0;\n  printf(\"Enter an integer: \");\n  scanf(\"%d\", &n);\n  for (i = 2; i <= n; i += 2) { // Increment by 2 to only check even numbers\n    sum += i;\n  }\n  printf(\"Sum: %d\\n\", sum);\n  return 0;\n}\n/*Explanation: The for loop starts at 2 and increments by 2 in each iteration, ensuring that only even numbers are added to the sum.*/",
+        "concepts": [
+          "for loop",
+          "even numbers",
+          "summation"
+        ]
+      },
+      {
+        "title": "Check if a Number is Prime",
+        "description": "Write a program that checks if a number is a prime number.",
+        "example": "Input: 17\nOutput: Prime",
+        "solution": "#include <stdio.h>\n#include <stdbool.h>\n\nbool isPrime(int n) {\n  if (n <= 1) return false;\n  for (int i = 2; i * i <= n; i++) {\n    if (n % i == 0) return false;\n  }\n  return true;\n}\n\nint main() {\n  int num;\n  printf(\"Enter an integer: \");\n  scanf(\"%d\", &num);\n  if (isPrime(num)) {\n    printf(\"Prime\\n\");\n  } else {\n    printf(\"Not Prime\\n\");\n  }\n  return 0;\n}\n/*Explanation: The isPrime function checks if a number is prime. It iterates from 2 up to the square root of n.  Includes stdbool.h and uses bool type for readability. Handles the base cases (n <= 1).*/",
+        "concepts": [
+          "prime number",
+          "functions",
+          "boolean data type",
+          "stdbool.h"
+        ]
+      },
+      {
+        "title": "Swap Two Numbers (using a temporary variable)",
+        "description": "Write a program to swap two numbers using a temporary variable.",
+        "example": "Input: 5 10\nOutput: a = 10, b = 5",
+        "solution": "#include <stdio.h>\n\nint main() {\n  int a, b, temp;\n  printf(\"Enter two integers: \");\n  scanf(\"%d %d\", &a, &b);\n  temp = a;\n  a = b;\n  b = temp;\n  printf(\"a = %d, b = %d\\n\", a, b);\n  return 0;\n}\n/*Explanation: The temporary variable 'temp' is used to hold the value of 'a' while 'a' is assigned the value of 'b'.  Then, 'b' is assigned the value of 'temp', effectively swapping the values.*/",
+        "concepts": [
+          "variables",
+          "assignment",
+          "temporary variable"
+        ]
+      },
+      {
+        "title": "Print a Simple Pattern",
+        "description": "Write a program to print the following pattern:\n*\n**\n***",
+        "example": "Output:\n*\n**\n***",
+        "solution": "#include <stdio.h>\n\nint main() {\n  int i, j;\n  for (i = 1; i <= 3; i++) {\n    for (j = 1; j <= i; j++) {\n      printf(\"*\");\n    }\n    printf(\"\\n\");\n  }\n  return 0;\n}\n/*Explanation: Nested loops are used to print the pattern. The outer loop controls the number of rows, and the inner loop controls the number of asterisks in each row.*/",
+        "concepts": [
+          "nested loops",
+          "loops",
+          "pattern printing"
+        ]
+      },
+      {
+        "title": "Simple Calculator",
+        "description": "Write a program that takes two numbers and an operator (+, -, *, /) as input and performs the corresponding operation.",
+        "example": "Input: 5 2 +\nOutput: 7.00",
+        "solution": "#include <stdio.h>\n\nint main() {\n  float num1, num2, result;\n  char operator;\n\n  printf(\"Enter two numbers and an operator (+, -, *, /): \");\n  scanf(\"%f %f %c\", &num1, &num2, &operator);\n  scanf(\"%c\", &operator); // Consume newline character\n\n\n  switch (operator) {\n    case '+':\n      result = num1 + num2;\n      break;\n    case '-':\n      result = num1 - num2;\n      break;\n    case '*':\n      result = num1 * num2;\n      break;\n    case '/':\n      if (num2 == 0) {\n        printf(\"Error: Division by zero\\n\");\n        return 1;\n      }\n      result = num1 / num2;\n      break;\n    default:\n      printf(\"Error: Invalid operator\\n\");\n      return 1;\n  }\n\n  printf(\"%.2f\\n\", result);\n  return 0;\n}\n/*Explanation: Uses a switch statement to perform the appropriate operation based on the input operator. Includes error handling for division by zero and invalid operator.  Consumes the newline character left in the input buffer after reading the numbers using scanf.*/",
+        "concepts": [
+          "switch statement",
+          "operators",
+          "error handling",
+          "input/output"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "title": "Sample Medium Problem",
+        "description": "A sample medium level problem for c",
+        "solution": "// Sample solution for c",
+        "concepts": [
+          "medium_programming"
+        ]
+      }
+    ],
+    "advanced": [
+      {
+        "title": "Sample Advanced Problem",
+        "description": "A sample advanced level problem for c",
+        "solution": "// Sample solution for c",
+        "concepts": [
+          "advanced_programming"
+        ]
+      }
+    ]
+  }
+}
