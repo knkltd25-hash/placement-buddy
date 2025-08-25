@@ -101,10 +101,16 @@ app.add_middleware(
 
 sessions = {}
 AVAILABLE_DOMAINS = ["python", "data_science", "java", "web_development"]
-HISTORY_FILE = "chat_history.csv"
-TEST_HISTORY_CSV = "test_history.csv"
-PERFORMANCE_CSV = "performance.csv"
-CODE_PROBLEMS_FILE = "code_problems.json"
+
+# Create data directory for persistent storage
+DATA_DIR = os.getenv('DATA_DIR', './data')
+os.makedirs(DATA_DIR, exist_ok=True)
+
+# Update file paths to use data directory
+HISTORY_FILE = os.path.join(DATA_DIR, "chat_history.csv")
+TEST_HISTORY_CSV = os.path.join(DATA_DIR, "test_history.csv")
+PERFORMANCE_CSV = os.path.join(DATA_DIR, "performance.csv")
+CODE_PROBLEMS_FILE = os.path.join(DATA_DIR, "code_problems.json")
 
 PROGRAMMING_LANGUAGES = ["python", "java", "javascript", "cpp", "c"]
 
@@ -309,11 +315,6 @@ initialize_csv_files()
 
 # Generate code problems if not exists
 generate_code_problems()
-
-@app.get("/health")
-def health_check():
-    """Health check endpoint for Docker"""
-    return {"status": "healthy", "timestamp": datetime.now().isoformat()}
 
 @app.get("/domains")
 def get_domains(current_user: dict = Depends(get_current_user)):
